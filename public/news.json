@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-11-28T22:32:01.810980+00:00",
+  "updated_at": "2026-11-28T22:40:35.124893+00:00",
   "news": [
+    {
+      "title": "White Sox reach 2-year deal with veteran RHP Martinez (source)",
+      "link": "https://www.mlb.com/news/nick-martinez-white-sox-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/rl5ieirwkydud9wx2wd0",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jared Greenspan, Scott Merkin",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T22:33:00+00:00",
+      "time_ago": "7m ago"
+    },
+    {
+      "title": "Mets adding lefty reliever Vesia on 3-year deal (source)",
+      "link": "https://www.mlb.com/news/alex-vesia-mets-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/p55xkmrkwmwdhojtv7ph",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brent Maguire",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T22:30:34+00:00",
+      "time_ago": "10m ago"
+    },
+    {
+      "title": "Right-hander Canning joins Cardinals on one-year deal (source)",
+      "link": "https://www.mlb.com/news/griffin-canning-cardinals-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gt6hvxaxivm5kh5jcapp",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Manny Randhawa",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T22:22:25+00:00",
+      "time_ago": "18m ago"
+    },
     {
       "title": "Casas' off-field gesture even grander than slam in return to game action",
       "link": "https://www.mlb.com/news/triston-casas-hits-grand-slam-in-dominican-winter-league",
@@ -12,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T22:05:00+00:00",
-      "time_ago": "27m ago"
+      "time_ago": "35m ago"
     },
     {
       "title": "Morejon agrees to 5-year, $115 million deal with Blue Jays (source)",
@@ -25,7 +64,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T21:58:52+00:00",
-      "time_ago": "33m ago"
+      "time_ago": "41m ago"
     },
     {
       "title": "The latest MLB rumors and free-agent news",
@@ -54,19 +93,6 @@
       "time_ago": "1h ago"
     },
     {
-      "title": "White Sox reach 2-year deal with veteran RHP Martinez (source)",
-      "link": "https://www.mlb.com/news/nick-martinez-white-sox-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/rl5ieirwkydud9wx2wd0",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jared Greenspan",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T20:47:14+00:00",
-      "time_ago": "1h ago"
-    },
-    {
       "title": "D-backs nab Japanese righty Takahashi on 1-year deal",
       "link": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal",
       "summary": "",
@@ -77,33 +103,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T19:35:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Mahle staying with Braves on 2-year, $40 million deal",
-      "link": "https://www.mlb.com/news/tyler-mahle-braves-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/uisf2feud3jgf2mewzy0",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Shanthi Sepe-Chepuru, Mark Bowman",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T18:00:00+00:00",
-      "time_ago": "4h ago"
-    },
-    {
-      "title": "Nicaragua, China advance to 2027 Premier12 tournament",
-      "link": "https://www.mlb.com/news/nicaragua-china-advance-to-2027-premier12-tournament",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/x6ci9jis2i9m2csdl2mo",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Michael Clair",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-28T17:27:51+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "3h ago"
     }
   ]
 }
