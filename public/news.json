@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-28T21:58:07.567436+00:00",
+  "updated_at": "2026-11-28T22:12:47.112545+00:00",
   "news": [
+    {
+      "title": "Casas' off-field gesture even grander than slam in return to game action",
+      "link": "https://www.mlb.com/news/triston-casas-hits-grand-slam-in-dominican-winter-league",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1795835662/mlb/oe2xro96n5jnc5azx9ja",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Ian Browne, Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-28T22:05:00+00:00",
+      "time_ago": "7m ago"
+    },
+    {
+      "title": "Morejon agrees to 5-year, $115 million deal with Blue Jays (source)",
+      "link": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/adjgtnr36qcfnfvswupd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T21:58:52+00:00",
+      "time_ago": "13m ago"
+    },
     {
       "title": "The latest MLB rumors and free-agent news",
       "link": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
@@ -12,19 +38,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T20:58:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Hot Stove Rumors: Morejon, Yankees, Blue Jays, Suzuki, Braves",
-      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gzqh66vvsjzkbjuerin1",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-28T20:54:20+00:00",
       "time_ago": "1h ago"
     },
     {
@@ -77,19 +90,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T18:00:00+00:00",
-      "time_ago": "3h ago"
-    },
-    {
-      "title": "Yankees reportedly in pursuit of flamethrowing LHP Morejon",
-      "link": "https://www.mlb.com/news/yankees-reportedly-pursuing-free-agent-reliever-adrian-morejon",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/esap3jsmw1ikxmvh7tlg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Thomas Harrigan",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-11-28T17:56:06+00:00",
       "time_ago": "4h ago"
     },
     {
