@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-11-28T22:54:39.830346+00:00",
+  "updated_at": "2026-11-28T23:33:40.936678+00:00",
   "news": [
+    {
+      "title": "Mets adding lefty reliever Vesia on 3-year deal (sources)",
+      "link": "https://www.mlb.com/news/alex-vesia-mets-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/p55xkmrkwmwdhojtv7ph",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony DiComo",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T23:15:00+00:00",
+      "time_ago": "18m ago"
+    },
+    {
+      "title": "Mets secure Benge with 8-year, $130M extension (source)",
+      "link": "https://www.mlb.com/news/carson-benge-mets-extension",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/t6pwsp3gyi67rwkg1j0d",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-28T23:12:00+00:00",
+      "time_ago": "21m ago"
+    },
+    {
+      "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal (source)",
+      "link": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/adjgtnr36qcfnfvswupd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Keegan Matheson",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T23:03:00+00:00",
+      "time_ago": "30m ago"
+    },
+    {
+      "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves",
+      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gzqh66vvsjzkbjuerin1",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-28T22:42:00+00:00",
+      "time_ago": "51m ago"
+    },
     {
       "title": "The latest MLB rumors and free-agent news",
       "link": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
@@ -12,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T22:42:00+00:00",
-      "time_ago": "12m ago"
+      "time_ago": "51m ago"
     },
     {
       "title": "White Sox reach 2-year deal with veteran RHP Martinez (source)",
@@ -25,20 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T22:33:00+00:00",
-      "time_ago": "21m ago"
-    },
-    {
-      "title": "Mets adding lefty reliever Vesia on 3-year deal (source)",
-      "link": "https://www.mlb.com/news/alex-vesia-mets-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/p55xkmrkwmwdhojtv7ph",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T22:30:34+00:00",
-      "time_ago": "24m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Right-hander Canning joins Cardinals on one-year deal (source)",
@@ -51,7 +90,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T22:22:25+00:00",
-      "time_ago": "32m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Casas' off-field gesture even grander than slam in return to game action",
@@ -64,46 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T22:05:00+00:00",
-      "time_ago": "49m ago"
-    },
-    {
-      "title": "Morejon agrees to 5-year, $115 million deal with Blue Jays (source)",
-      "link": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/adjgtnr36qcfnfvswupd",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T21:58:52+00:00",
-      "time_ago": "55m ago"
-    },
-    {
-      "title": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
-      "link": "https://www.mlb.com/news/mauricio-dubon-contract-braves",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gtmtthsqqzyvah8nxi9e",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Shanthi Sepe-Chepuru, Mark Bowman",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T20:52:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "D-backs nab Japanese righty Takahashi on 1-year deal",
-      "link": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cwhmt3a8qojimov4mgcg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Thomas Harrigan",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T19:35:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "1h ago"
     }
   ]
 }
