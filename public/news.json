@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-29T00:43:28.360852+00:00",
+  "updated_at": "2026-11-29T01:09:03.705074+00:00",
   "news": [
+    {
+      "title": "Taveras joins Mets on Minor League deal to compete for OF role (source)",
+      "link": "https://www.mlb.com/news/leody-taveras-mets-minor-league-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1795912552/mlb/r7nkhdhf9zajxto9vqij",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Theo DeRosa",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-29T01:02:54+00:00",
+      "time_ago": "6m ago"
+    },
+    {
+      "title": "How will AL champs' rotation stack up for 2027?",
+      "link": "https://www.mlb.com/news/rays-rotation-outlook-for-2027",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1795908644/mlb/rswndtbiitrrd5ugidyi",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-29T00:34:03+00:00",
+      "time_ago": "35m ago"
+    },
     {
       "title": "Mets secure Benge with 8-year, $130M extension (source)",
       "link": "https://www.mlb.com/news/carson-benge-mets-extension",
@@ -12,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T00:15:00+00:00",
-      "time_ago": "28m ago"
+      "time_ago": "54m ago"
     },
     {
       "title": "Reds reach 1-year deal with revitalized Montas (source)",
@@ -25,7 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T23:54:37+00:00",
-      "time_ago": "48m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers?",
@@ -64,45 +90,19 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T23:03:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves",
       "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
       "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gzqh66vvsjzkbjuerin1",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qsnbkl59pozhmjmdbwxr",
       "source": "MLB.com",
       "source_color": "#002D72",
       "author": "MLB.com",
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T22:42:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "The latest MLB rumors and free-agent news",
-      "link": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ohww7kflprhko3e7nxdh",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-28T22:42:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "White Sox reach 2-year deal with veteran RHP Martinez (source)",
-      "link": "https://www.mlb.com/news/nick-martinez-white-sox-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/rl5ieirwkydud9wx2wd0",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jared Greenspan, Scott Merkin",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T22:33:00+00:00",
       "time_ago": "2h ago"
     }
   ]
