@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-29T21:12:15.409125+00:00",
+  "updated_at": "2026-11-29T21:25:22.261004+00:00",
   "news": [
+    {
+      "title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
+      "link": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yzfzppcszijkhaogj0p2",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Kennedi Landry",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-29T20:45:00+00:00",
+      "time_ago": "40m ago"
+    },
     {
       "title": "Keeping track of all the moves you might have missed over the holiday",
       "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T20:36:00+00:00",
-      "time_ago": "36m ago"
+      "time_ago": "49m ago"
     },
     {
       "title": "Sato starts Cubs tenure with visits to Bulls, Blackhawks games ... with MVPCA in tow",
@@ -25,7 +38,7 @@
       "tag": "Award",
       "tag_color": "#16A34A",
       "pub_date": "2026-11-29T20:34:58+00:00",
-      "time_ago": "37m ago"
+      "time_ago": "50m ago"
     },
     {
       "title": "Busy Rangers bolster OF with deals for Raley, Mullins (source)",
@@ -38,7 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T20:20:00+00:00",
-      "time_ago": "52m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Mahle staying with Braves on 2-year, $40 million deal",
@@ -64,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T19:16:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Hot Stove Rumors: Blue Jays, Padres, Dylan Crews, Cardinals",
@@ -77,19 +90,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T19:08:28+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
-      "link": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yzfzppcszijkhaogj0p2",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Max Ralph",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-29T18:16:00+00:00",
       "time_ago": "2h ago"
     },
     {
