@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-11-28T23:50:21.337173+00:00",
+  "updated_at": "2026-11-29T00:20:08.117970+00:00",
   "news": [
+    {
+      "title": "Mets secure Benge with 8-year, $130M extension (source)",
+      "link": "https://www.mlb.com/news/carson-benge-mets-extension",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/twoo1ltmmwhjjiw2yzed",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony DiComo",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-29T00:15:00+00:00",
+      "time_ago": "5m ago"
+    },
+    {
+      "title": "Reds reach 1-year deal with revitalized Montas (source)",
+      "link": "https://www.mlb.com/news/frankie-montas-reds-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/azmbt0presamd8kmf9mm",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-28T23:54:37+00:00",
+      "time_ago": "25m ago"
+    },
+    {
+      "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers?",
+      "link": "https://www.mlb.com/news/yankees-free-agent-options-after-morejon-vesia-deals",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/esap3jsmw1ikxmvh7tlg",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Thomas Harrigan",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-28T23:33:00+00:00",
+      "time_ago": "47m ago"
+    },
     {
       "title": "Mets adding lefty reliever Vesia on 3-year deal (sources)",
       "link": "https://www.mlb.com/news/alex-vesia-mets-contract",
@@ -12,20 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T23:15:00+00:00",
-      "time_ago": "35m ago"
-    },
-    {
-      "title": "Mets secure Benge with 8-year, $130M extension (source)",
-      "link": "https://www.mlb.com/news/carson-benge-mets-extension",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/t6pwsp3gyi67rwkg1j0d",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-28T23:12:00+00:00",
-      "time_ago": "38m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal (source)",
@@ -38,7 +64,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T23:03:00+00:00",
-      "time_ago": "47m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves",
@@ -77,32 +103,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T22:33:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Right-hander Canning joins Cardinals on one-year deal (source)",
-      "link": "https://www.mlb.com/news/griffin-canning-cardinals-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gt6hvxaxivm5kh5jcapp",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Manny Randhawa",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T22:22:25+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Casas' off-field gesture even grander than slam in return to game action",
-      "link": "https://www.mlb.com/news/triston-casas-hits-grand-slam-in-dominican-winter-league",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1795835662/mlb/oe2xro96n5jnc5azx9ja",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Ian Browne, Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-28T22:05:00+00:00",
       "time_ago": "1h ago"
     }
   ]
