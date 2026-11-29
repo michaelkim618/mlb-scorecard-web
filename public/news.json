@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:20:08.117970+00:00",
+  "updated_at": "2026-11-29T00:43:28.360852+00:00",
   "news": [
     {
       "title": "Mets secure Benge with 8-year, $130M extension (source)",
@@ -12,7 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T00:15:00+00:00",
-      "time_ago": "5m ago"
+      "time_ago": "28m ago"
     },
     {
       "title": "Reds reach 1-year deal with revitalized Montas (source)",
@@ -25,7 +25,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T23:54:37+00:00",
-      "time_ago": "25m ago"
+      "time_ago": "48m ago"
     },
     {
       "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers?",
@@ -38,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T23:33:00+00:00",
-      "time_ago": "47m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Mets adding lefty reliever Vesia on 3-year deal (sources)",
@@ -77,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T22:42:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "The latest MLB rumors and free-agent news",
@@ -90,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-28T22:42:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "White Sox reach 2-year deal with veteran RHP Martinez (source)",
@@ -103,7 +103,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-28T22:33:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     }
   ]
 }
