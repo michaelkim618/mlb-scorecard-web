@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-29T03:54:10.386477+00:00",
+  "updated_at": "2026-11-29T06:23:56.473520+00:00",
   "news": [
+    {
+      "title": "Twins, versatile veteran Sosa agree to 2-year contract (source)",
+      "link": "https://www.mlb.com/news/edmundo-sosa-twins-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ywadg8xnhmsav3tvi6f2",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Matthew Leach",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-29T05:08:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "5 questions about free-agent market after flurry of moves",
+      "link": "https://www.mlb.com/news/mlb-free-agency-questions-entering-december-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/sgvjfrhzv7py3s5hqmo7",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Mark Feinsand",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-29T04:43:00+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal (source)",
       "link": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
@@ -12,7 +38,20 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T03:50:00+00:00",
-      "time_ago": "4m ago"
+      "time_ago": "2h ago"
+    },
+    {
+      "title": "A 2026 performance from each team to be thankful for",
+      "link": "https://www.mlb.com/news/best-2026-performance-from-each-mlb-team",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/rumqgxif34kwtozpqtwc",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Will Leitch",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-29T03:09:30+00:00",
+      "time_ago": "3h ago"
     },
     {
       "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers?",
@@ -25,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T01:28:00+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "4h ago"
     },
     {
       "title": "Taveras joins Mets on Minor League deal to compete for OF role (report)",
@@ -38,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T01:02:54+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "Keeping track of all the moves you might have missed over the holiday",
@@ -51,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T00:46:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "How will AL champs' rotation stack up for 2027?",
@@ -64,46 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-29T00:34:03+00:00",
-      "time_ago": "3h ago"
-    },
-    {
-      "title": "Mets secure Benge with 8-year, $130M extension (source)",
-      "link": "https://www.mlb.com/news/carson-benge-mets-extension",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/twoo1ltmmwhjjiw2yzed",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony DiComo",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-29T00:15:00+00:00",
-      "time_ago": "3h ago"
-    },
-    {
-      "title": "Reds reach 1-year deal with revitalized Montas (source)",
-      "link": "https://www.mlb.com/news/frankie-montas-reds-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/azmbt0presamd8kmf9mm",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T23:54:37+00:00",
-      "time_ago": "3h ago"
-    },
-    {
-      "title": "Mets adding lefty reliever Vesia on 3-year deal (sources)",
-      "link": "https://www.mlb.com/news/alex-vesia-mets-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/p55xkmrkwmwdhojtv7ph",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony DiComo",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-28T23:15:00+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "5h ago"
     }
   ]
 }
