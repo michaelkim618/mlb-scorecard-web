@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-11-30T04:27:54.325756+00:00",
+  "updated_at": "2026-11-30T07:03:52.366757+00:00",
   "news": [
+    {
+      "title": "Giants adding closer Jansen on free-agent deal (source)",
+      "link": "https://www.mlb.com/news/kenley-jansen-giants-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/oidrq0eqfzkcr4yuqeuz",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brent Maguire",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T05:56:34+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "King returning to Padres on four-year, $108M deal (sources)",
+      "link": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/q2voq7jcrvp5mgejvj0s",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "AJ Cassavell and Thomas Harrigan",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T05:51:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Padres land Seiya Suzuki in free-agent signing flurry (sources)",
+      "link": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wavhhsd1dtqgvjoapsof",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Max Ralph and AJ Cassavell",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T05:32:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Padres go from quiet spectators to free agency bombshells in just an hour",
+      "link": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mvd20iivb5vselrvn5ax",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "AJ Cassavell",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T04:27:00+00:00",
+      "time_ago": "2h ago"
+    },
+    {
+      "title": "Keeping track of all the moves you might have missed over the holiday",
+      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T04:19:00+00:00",
+      "time_ago": "2h ago"
+    },
     {
       "title": "Hot Stove Rumors: Blue Jays, Yankees, Dylan Crews, Cardinals, Woodruff",
       "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
@@ -12,20 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:52:00+00:00",
-      "time_ago": "35m ago"
-    },
-    {
-      "title": "Padres go from quiet spectators to free agency bombshells in less than half an hour",
-      "link": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mvd20iivb5vselrvn5ax",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "AJ Cassavell",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T03:37:00+00:00",
-      "time_ago": "50m ago"
+      "time_ago": "3h ago"
     },
     {
       "title": "The latest MLB rumors and free-agent news",
@@ -38,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:24:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "3h ago"
     },
     {
       "title": "Burleson agrees to extension with Cardinals (source)",
@@ -51,59 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:18:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Keeping track of all the moves you might have missed over the holiday",
-      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T03:05:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "King returning to Padres on four-year, $108M deal (source)",
-      "link": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/q2voq7jcrvp5mgejvj0s",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T02:47:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Padres land Seiya Suzuki in back-to-back splashes (source)",
-      "link": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wavhhsd1dtqgvjoapsof",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T02:27:33+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
-      "link": "https://www.mlb.com/news/luis-arraez-yankees-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nqpu1zzvl8ikrr2uowzg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Bryan Hoch",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T01:30:00+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "3h ago"
     }
   ]
 }
