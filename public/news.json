@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T15:56:54.938948+00:00",
+  "updated_at": "2026-11-30T16:40:32.697995+00:00",
   "news": [
+    {
+      "title": "Marlins agree to 1-year deal with Ildemaro Vargas (sources)",
+      "link": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/i15n2p1jepgh6wkbs4lu",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Max Ralph and Christina De Nicola",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T16:01:00+00:00",
+      "time_ago": "39m ago"
+    },
     {
       "title": "Sanoja agrees to 7-year extension with Marlins (sources)",
       "link": "https://www.mlb.com/news/javier-sanoja-marlins-extension",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T15:46:00+00:00",
-      "time_ago": "10m ago"
+      "time_ago": "54m ago"
     },
     {
       "title": "White Sox name Connor Onion new TV play-by-play voice",
@@ -25,19 +38,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T15:30:06+00:00",
-      "time_ago": "26m ago"
-    },
-    {
-      "title": "Marlins agree to 1-year deal with Ildemaro Vargas (source)",
-      "link": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/i15n2p1jepgh6wkbs4lu",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Max Ralph",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T14:55:11+00:00",
       "time_ago": "1h ago"
     },
     {
@@ -77,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T05:32:00+00:00",
-      "time_ago": "10h ago"
+      "time_ago": "11h ago"
     },
     {
       "title": "Padres go from quiet spectators to free agency bombshells in just an hour",
@@ -90,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T04:27:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "Keeping track of all the moves you might have missed over the holiday",
@@ -103,7 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T04:19:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     }
   ]
 }
