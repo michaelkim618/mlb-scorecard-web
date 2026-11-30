@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-30T02:20:28.369815+00:00",
+  "updated_at": "2026-11-30T02:47:43.955459+00:00",
   "news": [
+    {
+      "title": "Padres land Seiya Suzuki in back-to-back splashes (source)",
+      "link": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wavhhsd1dtqgvjoapsof",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T02:27:33+00:00",
+      "time_ago": "20m ago"
+    },
+    {
+      "title": "King returning to Padres on four-year, $108M deal (source)",
+      "link": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/q2voq7jcrvp5mgejvj0s",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T02:20:47+00:00",
+      "time_ago": "26m ago"
+    },
     {
       "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
       "link": "https://www.mlb.com/news/luis-arraez-yankees-contract",
@@ -12,7 +38,20 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T01:30:00+00:00",
-      "time_ago": "50m ago"
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Every team's longest home run of 2026",
+      "link": "https://www.mlb.com/news/longest-home-run-for-each-mlb-team-in-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/z9ch3f6zqwd3pox4li1d",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Shanthi Sepe-Chepuru",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T01:00:00+00:00",
+      "time_ago": "1h ago"
     },
     {
       "title": "Keeping track of all the moves you might have missed over the holiday",
@@ -25,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T00:35:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal",
@@ -38,20 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T00:33:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Did you know that a Rangers top prospect is one of the Baseball Bat Bros?",
-      "link": "https://www.mlb.com/news/baseball-bat-bros-youtube-rangers-prospect-john-taylor",
-      "summary": "John and Will Taylor’s journey as YouTubers went from personal curiosity to 1 million subscribers",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nfzqhjximlkuowkkzcw3",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brendan Samson",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T00:30:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
@@ -64,7 +90,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T20:45:00+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "Sato starts Cubs tenure with visits to Bulls, Blackhawks games ... with MVPCA in tow",
@@ -77,32 +103,6 @@
       "tag": "Award",
       "tag_color": "#16A34A",
       "pub_date": "2026-11-29T20:34:58+00:00",
-      "time_ago": "5h ago"
-    },
-    {
-      "title": "Busy Rangers bolster OF with deals for Raley, Mullins (source)",
-      "link": "https://www.mlb.com/news/luke-raley-rangers-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zzmmclrrozpbqqkhbukl",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire and Kennedi Landry",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-29T20:20:00+00:00",
-      "time_ago": "6h ago"
-    },
-    {
-      "title": "Mahle staying with Braves on 2-year, $40 million deal",
-      "link": "https://www.mlb.com/news/tyler-mahle-braves-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/uisf2feud3jgf2mewzy0",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Shanthi Sepe-Chepuru, Mark Bowman",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-29T20:09:00+00:00",
       "time_ago": "6h ago"
     }
   ]
