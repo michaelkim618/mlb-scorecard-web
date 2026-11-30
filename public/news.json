@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-11-30T03:02:10.518470+00:00",
+  "updated_at": "2026-11-30T03:35:49.077470+00:00",
   "news": [
+    {
+      "title": "The latest MLB rumors and free-agent news",
+      "link": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ohww7kflprhko3e7nxdh",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T03:24:00+00:00",
+      "time_ago": "11m ago"
+    },
+    {
+      "title": "Hot Stove Rumors: Blue Jays, Dylan Crews, Cardinals, Woodruff",
+      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j1wbwrlmorqtz9l8bgf3",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T03:21:00+00:00",
+      "time_ago": "14m ago"
+    },
+    {
+      "title": "Padres go from quiet spectators to free agency bombshells in less than half an hour",
+      "link": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mvd20iivb5vselrvn5ax",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "AJ Cassavell",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T03:20:19+00:00",
+      "time_ago": "15m ago"
+    },
     {
       "title": "Burleson agrees to extension with Cardinals (source)",
       "link": "https://www.mlb.com/news/alec-burleson-st-louis-cardinals-extension",
@@ -8,11 +47,37 @@
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/dd2ttabgejy3apqkbobw",
       "source": "MLB.com",
       "source_color": "#002D72",
-      "author": "",
+      "author": "Brent Maguire",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-11-30T02:56:06+00:00",
-      "time_ago": "6m ago"
+      "pub_date": "2026-11-30T03:18:00+00:00",
+      "time_ago": "17m ago"
+    },
+    {
+      "title": "Keeping track of all the moves you might have missed over the holiday",
+      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T03:05:00+00:00",
+      "time_ago": "30m ago"
+    },
+    {
+      "title": "King returning to Padres on four-year, $108M deal (source)",
+      "link": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/q2voq7jcrvp5mgejvj0s",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T02:47:00+00:00",
+      "time_ago": "48m ago"
     },
     {
       "title": "Padres land Seiya Suzuki in back-to-back splashes (source)",
@@ -25,20 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T02:27:33+00:00",
-      "time_ago": "34m ago"
-    },
-    {
-      "title": "King returning to Padres on four-year, $108M deal (source)",
-      "link": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/q2voq7jcrvp5mgejvj0s",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T02:20:47+00:00",
-      "time_ago": "41m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
@@ -51,59 +103,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T01:30:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Every team's longest home run of 2026",
-      "link": "https://www.mlb.com/news/longest-home-run-for-each-mlb-team-in-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/z9ch3f6zqwd3pox4li1d",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Shanthi Sepe-Chepuru",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T01:00:00+00:00",
       "time_ago": "2h ago"
-    },
-    {
-      "title": "Keeping track of all the moves you might have missed over the holiday",
-      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T00:35:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal",
-      "link": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/adjgtnr36qcfnfvswupd",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Keegan Matheson",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T00:33:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Sources: Yankees add three-time batting champ Arraez on 3-year deal",
-      "link": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal",
-      "summary": "Free agent infielder Luis Arraez and the New York Yankees agreed to a three-year, $45 million contract, sources told ESPN's Jeff Passan on Sunday.",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0807%2Fr1698794_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-29T22:06:36+00:00",
-      "time_ago": "4h ago"
     }
   ]
 }
