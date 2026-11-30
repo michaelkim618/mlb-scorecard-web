@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T20:24:09.600660+00:00",
+  "updated_at": "2026-11-30T20:53:43.863376+00:00",
   "news": [
+    {
+      "title": "LHP Okert agrees with Twins on one-year deal with club option (source)",
+      "link": "https://www.mlb.com/news/steven-okert-contract-with-twins",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/k6zrtyyj2z1m743r9jni",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Aiden Stepansky",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T20:39:08+00:00",
+      "time_ago": "14m ago"
+    },
     {
       "title": "Pirates bolster rotation with Sears, catching depth with Wong (sources)",
       "link": "https://www.mlb.com/news/jp-sears-connor-wong-pirates-contracts",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T20:08:00+00:00",
-      "time_ago": "16m ago"
+      "time_ago": "45m ago"
     },
     {
       "title": "Newly extended Ewing has 'fallen in love with being a Met'",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T20:00:41+00:00",
-      "time_ago": "23m ago"
+      "time_ago": "53m ago"
     },
     {
       "title": "Rays announce 3-year extension with ace Rasmussen",
@@ -38,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T19:52:00+00:00",
-      "time_ago": "32m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "The latest MLB rumors and free-agent news",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T19:52:00+00:00",
-      "time_ago": "32m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Hot Stove Rumors: Arozarena, Blue Jays, Lowe, Phillies, Yankees, Padres",
@@ -64,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T19:49:50+00:00",
-      "time_ago": "34m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Breakout hurler Bradley, Twins agree on 5-year extension (report)",
@@ -77,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T19:47:06+00:00",
-      "time_ago": "37m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Peralta radiates trademark warmth, enthusiasm in O’s introduction",
@@ -90,19 +103,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T19:34:00+00:00",
-      "time_ago": "50m ago"
-    },
-    {
-      "title": "A's agree to 1-year deal with veteran infielder Kiner-Falefa (source)",
-      "link": "https://www.mlb.com/news/isiah-kiner-falefa-athletics-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/eh1tykzrbktcax8zphgo",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Martín Gallegos",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T19:22:00+00:00",
       "time_ago": "1h ago"
     }
   ]
