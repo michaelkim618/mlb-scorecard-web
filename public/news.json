@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-30T03:53:25.598102+00:00",
+  "updated_at": "2026-11-30T04:27:54.325756+00:00",
   "news": [
+    {
+      "title": "Hot Stove Rumors: Blue Jays, Yankees, Dylan Crews, Cardinals, Woodruff",
+      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j1wbwrlmorqtz9l8bgf3",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T03:52:00+00:00",
+      "time_ago": "35m ago"
+    },
     {
       "title": "Padres go from quiet spectators to free agency bombshells in less than half an hour",
       "link": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:37:00+00:00",
-      "time_ago": "16m ago"
+      "time_ago": "50m ago"
     },
     {
       "title": "The latest MLB rumors and free-agent news",
@@ -25,20 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:24:00+00:00",
-      "time_ago": "29m ago"
-    },
-    {
-      "title": "Hot Stove Rumors: Blue Jays, Dylan Crews, Cardinals, Woodruff",
-      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j1wbwrlmorqtz9l8bgf3",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T03:21:00+00:00",
-      "time_ago": "32m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Burleson agrees to extension with Cardinals (source)",
@@ -51,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:18:00+00:00",
-      "time_ago": "35m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Keeping track of all the moves you might have missed over the holiday",
@@ -64,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T03:05:00+00:00",
-      "time_ago": "48m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "King returning to Padres on four-year, $108M deal (source)",
@@ -90,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T02:27:33+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
