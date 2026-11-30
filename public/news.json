@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-11-30T00:36:06.285339+00:00",
+  "updated_at": "2026-11-30T01:12:44.396519+00:00",
   "news": [
-    {
-      "title": "Keeping track of all the moves you might have missed over the holiday",
-      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-29T22:09:00+00:00",
-      "time_ago": "2h ago"
-    },
     {
       "title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
       "link": "https://www.mlb.com/news/luis-arraez-yankees-contract",
@@ -24,8 +11,47 @@
       "author": "Bryan Hoch",
       "tag": "Trade",
       "tag_color": "#7C3AED",
-      "pub_date": "2026-11-29T21:58:52+00:00",
-      "time_ago": "2h ago"
+      "pub_date": "2026-11-30T00:50:00+00:00",
+      "time_ago": "22m ago"
+    },
+    {
+      "title": "Keeping track of all the moves you might have missed over the holiday",
+      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T00:35:00+00:00",
+      "time_ago": "37m ago"
+    },
+    {
+      "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal",
+      "link": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/adjgtnr36qcfnfvswupd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Keegan Matheson",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-11-30T00:33:00+00:00",
+      "time_ago": "39m ago"
+    },
+    {
+      "title": "Did you know that a Rangers top prospect is one of the Baseball Bat Bros?",
+      "link": "https://www.mlb.com/news/baseball-bat-bros-youtube-rangers-prospect-john-taylor",
+      "summary": "John and Will Taylor’s journey as YouTubers went from personal curiosity to 1 million subscribers",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nfzqhjximlkuowkkzcw3",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brendan Samson",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T00:30:00+00:00",
+      "time_ago": "42m ago"
     },
     {
       "title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
@@ -38,7 +64,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T20:45:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "4h ago"
     },
     {
       "title": "Sato starts Cubs tenure with visits to Bulls, Blackhawks games ... with MVPCA in tow",
@@ -77,32 +103,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-29T20:09:00+00:00",
-      "time_ago": "4h ago"
-    },
-    {
-      "title": "Jazz, Blue Jays agree to one-year deal with player option for '28",
-      "link": "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ahulwuv86lfykgvpukk9",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Keegan Matheson",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-29T19:16:00+00:00",
-      "time_ago": "5h ago"
-    },
-    {
-      "title": "Hot Stove Rumors: Blue Jays, Padres, Dylan Crews, Cardinals",
-      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/j1wbwrlmorqtz9l8bgf3",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-29T19:08:28+00:00",
       "time_ago": "5h ago"
     }
   ]
