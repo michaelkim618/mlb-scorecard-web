@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-11-30T16:40:32.697995+00:00",
+  "updated_at": "2026-11-30T17:14:28.426208+00:00",
   "news": [
+    {
+      "title": "How to watch today's MLB introductory press conferences",
+      "link": "https://www.mlb.com/news/watch-mlb-press-conferences-on-monday-nov-30",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/jwhmnufssq5khudozqdw",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T17:10:00+00:00",
+      "time_ago": "4m ago"
+    },
+    {
+      "title": "A 50/50 revenue split could be mutually beneficial; here’s how",
+      "link": "https://www.mlb.com/news/benefits-of-a-50-50-revenue-split",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796055494/mlb/qbgr4qm537h2dxp3qm53",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Travis Sawchik",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T16:34:37+00:00",
+      "time_ago": "39m ago"
+    },
+    {
+      "title": "Baseball has a distribution-of-hope problem",
+      "link": "https://www.mlb.com/news/mlb-fans-large-market-teams-chance-to-see-world-series-win",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/f6rlhiyaaslfb4smxook",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Travis Sawchik",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T16:20:35+00:00",
+      "time_ago": "53m ago"
+    },
     {
       "title": "Marlins agree to 1-year deal with Ildemaro Vargas (sources)",
       "link": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
@@ -12,7 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T16:01:00+00:00",
-      "time_ago": "39m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Sanoja agrees to 7-year extension with Marlins (sources)",
@@ -25,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T15:46:00+00:00",
-      "time_ago": "54m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "White Sox name Connor Onion new TV play-by-play voice",
@@ -51,7 +90,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T06:53:00+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "10h ago"
     },
     {
       "title": "King returning to Padres on four-year, $108M deal (sources)",
@@ -64,46 +103,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T05:51:00+00:00",
-      "time_ago": "10h ago"
-    },
-    {
-      "title": "Padres land Seiya Suzuki in free-agent signing flurry (sources)",
-      "link": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wavhhsd1dtqgvjoapsof",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Max Ralph and AJ Cassavell",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T05:32:00+00:00",
       "time_ago": "11h ago"
-    },
-    {
-      "title": "Padres go from quiet spectators to free agency bombshells in just an hour",
-      "link": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mvd20iivb5vselrvn5ax",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "AJ Cassavell",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T04:27:00+00:00",
-      "time_ago": "12h ago"
-    },
-    {
-      "title": "Keeping track of all the moves you might have missed over the holiday",
-      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T04:19:00+00:00",
-      "time_ago": "12h ago"
     }
   ]
 }
