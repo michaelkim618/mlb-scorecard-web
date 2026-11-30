@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-11-30T19:50:01.599061+00:00",
+  "updated_at": "2026-11-30T19:55:38.647684+00:00",
   "news": [
+    {
+      "title": "Rays announce 3-year extension with ace Rasmussen",
+      "link": "https://www.mlb.com/news/drew-rasmussen-rays-extension",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/prjjjqqzwl9tgznlmm57",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Adam Berry",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T19:52:00+00:00",
+      "time_ago": "3m ago"
+    },
+    {
+      "title": "Hot Stove Rumors: Arozarena, Blue Jays, Lowe, Phillies, Yankees, Padres",
+      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zits0ovnkansb3qhl46j",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T19:49:50+00:00",
+      "time_ago": "5m ago"
+    },
+    {
+      "title": "Breakout hurler Bradley, Twins agree on 5-year extension (report)",
+      "link": "https://www.mlb.com/news/taj-bradley-extension-with-twins",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xfuqmjgggxgobjv5dn9b",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-11-30T19:47:06+00:00",
+      "time_ago": "8m ago"
+    },
     {
       "title": "Peralta radiates trademark warmth, enthusiasm in O’s introduction",
       "link": "https://www.mlb.com/news/freddy-peralta-discusses-joining-orioles-belief-in-new-team",
@@ -12,7 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T19:34:00+00:00",
-      "time_ago": "16m ago"
+      "time_ago": "21m ago"
     },
     {
       "title": "A's agree to 1-year deal with veteran infielder Kiner-Falefa (source)",
@@ -25,19 +64,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T19:22:00+00:00",
-      "time_ago": "28m ago"
-    },
-    {
-      "title": "Rays announce 3-year extension with ace Rasmussen",
-      "link": "https://www.mlb.com/news/drew-rasmussen-rays-extension",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/prjjjqqzwl9tgznlmm57",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Adam Berry",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T19:17:00+00:00",
       "time_ago": "33m ago"
     },
     {
@@ -51,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-11-30T19:09:00+00:00",
-      "time_ago": "41m ago"
+      "time_ago": "46m ago"
     },
     {
       "title": "Reds add righty Sulser, who pitched for AL champs in '26, on 1-year deal (sources)",
@@ -64,7 +90,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T19:07:00+00:00",
-      "time_ago": "43m ago"
+      "time_ago": "48m ago"
     },
     {
       "title": "Pirates reach deals with lefty Sears, catcher Wong (sources)",
@@ -77,33 +103,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-11-30T18:51:39+00:00",
-      "time_ago": "58m ago"
-    },
-    {
-      "title": "Keeping track of all the moves you might have missed over the holiday",
-      "link": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/asxqtn5vgdcghaxfzhlg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire, Theo DeRosa and Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T17:50:00+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "LIVE: Blue Jays welcome new slugger Jazz Chisholm Jr.",
-      "link": "https://www.mlb.com/news/adrian-morejon-jazz-chisholm-jr-introduced-by-blue-jays",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/a5u50b9iuxcpcqoxcjcl",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-11-30T17:35:00+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "1h ago"
     }
   ]
 }
