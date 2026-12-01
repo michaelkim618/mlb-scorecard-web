@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-01T03:40:04.806150+00:00",
+  "updated_at": "2026-12-01T04:03:45.575490+00:00",
   "news": [
+    {
+      "title": "Chourio picks up EVEN MORE hardware with Venezuelan HR derby win",
+      "link": "https://www.mlb.com/news/jackson-chourio-wins-venezuela-home-run-derby",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796095693/mlb/rgfugialfsgkepviwima",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Manny Randhawa",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-01T03:33:48+00:00",
+      "time_ago": "29m ago"
+    },
+    {
+      "title": "Boone muses on Arraez's lineup spot, strengthened Yanks bullpen",
+      "link": "https://www.mlb.com/news/aaron-boone-discusses-luis-arraez-s-lineup-spot-yankees-bullpen",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796089708/mlb/nzuo8gkskujtobnyojyf",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Bryan Hoch",
+      "tag": "Roster",
+      "tag_color": "#0284C7",
+      "pub_date": "2026-12-01T03:29:24+00:00",
+      "time_ago": "34m ago"
+    },
     {
       "title": "Mariners add Caballero in 3-player trade with Yankees",
       "link": "https://www.mlb.com/news/mariners-yankees-jose-caballero-trade",
@@ -12,7 +38,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-01T03:23:00+00:00",
-      "time_ago": "17m ago"
+      "time_ago": "40m ago"
     },
     {
       "title": "Rangers add Imanaga to rotation on 3-year deal",
@@ -25,7 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-01T03:05:00+00:00",
-      "time_ago": "35m ago"
+      "time_ago": "58m ago"
     },
     {
       "title": "Bradley signs 5-year extension with Twins after breakout season",
@@ -78,32 +104,6 @@
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-01T01:25:00+00:00",
       "time_ago": "2h ago"
-    },
-    {
-      "title": "Right-hander Canning joins Cardinals on one-year deal",
-      "link": "https://www.mlb.com/news/griffin-canning-cardinals-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gt6hvxaxivm5kh5jcapp",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Manny Randhawa",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-12-01T00:38:00+00:00",
-      "time_ago": "3h ago"
-    },
-    {
-      "title": "Antonetti 'elated' with deals for Bubic, Griffin as rotation looks to be strength",
-      "link": "https://www.mlb.com/news/guardians-rotation-picture-after-signing-kris-bubic-foster-griffin",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qozvdayntpyqm2itdjpn",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Tim Stebbins",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-11-30T23:50:55+00:00",
-      "time_ago": "3h ago"
     }
   ]
 }
