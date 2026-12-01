@@ -1,18 +1,70 @@
 {
-  "updated_at": "2026-12-01T17:14:57.566638+00:00",
+  "updated_at": "2026-12-01T17:53:52.049241+00:00",
   "news": [
     {
-      "title": "LIVE: Bradley, Twins discuss righty's new 5-year extension",
+      "title": "Star closer Miller, Padres agree to long-term extension (source)",
+      "link": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wufsdcb7ipu8l0un9jop",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "AJ Cassavell",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-01T17:36:00+00:00",
+      "time_ago": "17m ago"
+    },
+    {
+      "title": "LIVE: Mets introduce new ace Skubal to Big Apple",
+      "link": "https://www.mlb.com/news/tarik-skubal-introduced-by-mets",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/crumi3vaivokxtwsfx5k",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony DiComo",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-01T17:20:00+00:00",
+      "time_ago": "33m ago"
+    },
+    {
+      "title": "Free agent re-rank! The top names still available after flurry of deals",
+      "link": "https://www.mlb.com/news/ranking-2026-2027-mlb-free-agents-remaining-on-market",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796073997/mlb/ocqgb1leappbpuvpt2aq",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Thomas Harrigan",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-01T17:15:00+00:00",
+      "time_ago": "38m ago"
+    },
+    {
+      "title": "Bradley signs 5-year extension with Twins after breakout season",
       "link": "https://www.mlb.com/news/taj-bradley-extension-with-twins",
       "summary": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bgrrj4otoobf4gr33ebn",
       "source": "MLB.com",
       "source_color": "#002D72",
       "author": "Matthew Leach",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-01T16:52:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Remembering '27 HOF candidates as prospects",
+      "link": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ewdnuiuwiwoa2abzkxd4",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jim Callis",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-01T16:52:00+00:00",
-      "time_ago": "22m ago"
+      "pub_date": "2026-12-01T16:28:47+00:00",
+      "time_ago": "1h ago"
     },
     {
       "title": "Red Sox add Northeastern alum Civale to rotation mix (source)",
@@ -28,19 +80,6 @@
       "time_ago": "1h ago"
     },
     {
-      "title": "Star closer Miller, Padres agree to long-term extension (source)",
-      "link": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wufsdcb7ipu8l0un9jop",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Max Ralph",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T15:20:14+00:00",
-      "time_ago": "1h ago"
-    },
-    {
       "title": "The latest MLB rumors and free-agent news",
       "link": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
       "summary": "",
@@ -51,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-01T15:17:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Grichuk agrees to 1-year deal with Marlins (source)",
@@ -65,45 +104,6 @@
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-01T15:11:00+00:00",
       "time_ago": "2h ago"
-    },
-    {
-      "title": "Phillies adding Laureano to new-look outfield mix (source)",
-      "link": "https://www.mlb.com/news/ramon-laureano-phillies-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/cbnj37jhmxgbtynh2fax",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Theo DeRosa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T15:05:37+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Watch new Mets ace Skubal's introduction to New York (12:30 p.m. ET)",
-      "link": "https://www.mlb.com/news/tarik-skubal-introduced-by-mets",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/crumi3vaivokxtwsfx5k",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony DiComo",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T14:29:51+00:00",
-      "time_ago": "2h ago"
-    },
-    {
-      "title": "Phils add outfielder Daulton Varsho, infielder Gleyber Torres to mix (sources)",
-      "link": "https://www.mlb.com/news/daulton-varsho-phillies-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/dakesvikegxt2oseikpw",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Todd Zolecki",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T14:07:00+00:00",
-      "time_ago": "3h ago"
     }
   ]
 }
