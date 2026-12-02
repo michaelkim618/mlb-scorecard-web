@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-02T03:18:13.125157+00:00",
+  "updated_at": "2026-12-02T03:46:37.065069+00:00",
   "news": [
+    {
+      "title": "Pivetta signs incentive-packed 1-year deal with Nationals",
+      "link": "https://www.mlb.com/news/nick-pivetta-nationals-contract",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/vcljefwmntwtzfrwfxox",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jessica Camerato and Brent Maguire",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-02T03:16:00+00:00",
+      "time_ago": "30m ago"
+    },
+    {
+      "title": "After 48-hour transaction spree, Padres proving they’re all-in",
+      "link": "https://www.mlb.com/news/padres-seiya-suzuki-mason-miller-ty-france-address-media-after-deals",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796172238/mlb/p4msscpcn1e0acmxurgd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "AJ Cassavell",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-02T03:12:00+00:00",
+      "time_ago": "34m ago"
+    },
     {
       "title": "Tigers agree on Minor League deal with utilityman Davis Schneider (source)",
       "link": "https://www.mlb.com/news/davis-schneider-contract-tigers",
@@ -12,7 +38,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-02T03:06:00+00:00",
-      "time_ago": "12m ago"
+      "time_ago": "40m ago"
     },
     {
       "title": "Banking on return to peak form, Brewers sign Soroka",
@@ -25,7 +51,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-02T02:54:00+00:00",
-      "time_ago": "24m ago"
+      "time_ago": "52m ago"
     },
     {
       "title": "Active Cubs sign lefty reliever Yarbrough to one-year deal",
@@ -38,20 +64,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-02T02:35:00+00:00",
-      "time_ago": "43m ago"
-    },
-    {
-      "title": "Pivetta signs incentive-packed 1-year deal with Nationals",
-      "link": "https://www.mlb.com/news/nick-pivetta-nationals-contract",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/vcljefwmntwtzfrwfxox",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-12-02T02:25:15+00:00",
-      "time_ago": "52m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Padres acquire Duran for 3 prospects in trade with Red Sox",
@@ -64,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-02T02:20:00+00:00",
-      "time_ago": "58m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Free agent re-rank! The top names still available after flurry of deals",
@@ -90,19 +103,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-02T02:16:00+00:00",
-      "time_ago": "1h ago"
-    },
-    {
-      "title": "Without agreement on new CBA, MLB announces plans to commence lockout",
-      "link": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ttakzplmjc0b4kypxbmx",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Mark Feinsand",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-02T01:52:00+00:00",
       "time_ago": "1h ago"
     }
   ]
