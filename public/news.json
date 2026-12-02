@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-02T05:28:05.892044+00:00",
+  "updated_at": "2026-12-02T11:40:01.697056+00:00",
   "news": [
+    {
+      "title": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+      "link": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xd4agdgxlz8aczh5wutz",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-02T05:30:00+00:00",
+      "time_ago": "6h ago"
+    },
+    {
+      "title": "Australian Baseball League now available on MLB.TV",
+      "link": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wd0bewkal5gnurredxyu",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-02T05:30:00+00:00",
+      "time_ago": "6h ago"
+    },
+    {
+      "title": "Every team's retired numbers",
+      "link": "https://www.mlb.com/news/every-mlb-team-s-retired-numbers-c300753386",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zqe8yvnxm3a9af79vsan",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-02T05:30:00+00:00",
+      "time_ago": "6h ago"
+    },
+    {
+      "title": "Best debut season in each team's history",
+      "link": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qfix2ki7bppw2loqyp3t",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-02T05:30:00+00:00",
+      "time_ago": "6h ago"
+    },
+    {
+      "title": "1 guy you forgot was ever on your favorite team",
+      "link": "https://www.mlb.com/news/each-mlb-team-s-players-you-forgot-played-for-them",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/fhqxtslolw90zjzudf8t",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-02T05:30:00+00:00",
+      "time_ago": "6h ago"
+    },
     {
       "title": "FAQ on CBA negotiations between MLB and MLBPA",
       "link": "https://www.mlb.com/news/why-is-there-a-lockout-in-mlb-2026-27",
@@ -12,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-02T05:05:34+00:00",
-      "time_ago": "22m ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "More CBA updates and information",
@@ -25,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-02T05:05:26+00:00",
-      "time_ago": "22m ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "Without agreement on new CBA, MLB commences lockout",
@@ -38,72 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-02T05:01:00+00:00",
-      "time_ago": "27m ago"
-    },
-    {
-      "title": "A note about our website content",
-      "link": "https://www.mlb.com/news/a-note-about-our-website-content",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wpf4w3s0bm8lh0t6ylwe",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-02T05:01:00+00:00",
-      "time_ago": "27m ago"
-    },
-    {
-      "title": "A letter to baseball fans from Commissioner Rob Manfred",
-      "link": "https://www.mlb.com/news/commissioner-letter-to-fans-december-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ppwq6snzptokcbyct8bp",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-02T00:00:12+00:00",
-      "time_ago": "5h ago"
-    },
-    {
-      "title": "The best baseball players born on Dec. 2",
-      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-2",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/tdwpozhixlwv2lxklk6l",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T19:22:00+00:00",
-      "time_ago": "10h ago"
-    },
-    {
-      "title": "Posey, Lester headline 14 newcomers to Hall of Fame ballot",
-      "link": "https://www.mlb.com/news/2027-hall-of-fame-ballot-debuts",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/dr1yikrsghjyw0wj3rpg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brian Murphy",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T18:44:00+00:00",
-      "time_ago": "10h ago"
-    },
-    {
-      "title": "Everything you need to know about Baseball Hall of Fame voting",
-      "link": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/inigk5gwwkjiw9yrhfji",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T18:43:00+00:00",
-      "time_ago": "10h ago"
+      "time_ago": "6h ago"
     }
   ]
 }
