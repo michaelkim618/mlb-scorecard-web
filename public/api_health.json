@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-02T13:00:53.968310+00:00",
+  "checked_at": "2026-12-02T13:42:08.057114+00:00",
   "endpoints": {
     "schedule": {
       "ok": true,
       "status": 200,
-      "latency_ms": 218
+      "latency_ms": 51
     },
     "teams": {
       "ok": true,
       "status": 200,
-      "latency_ms": 81
+      "latency_ms": 23
     },
     "people": {
       "ok": true,
       "status": 200,
-      "latency_ms": 141
+      "latency_ms": 21
     }
   },
   "overall": "ok"
