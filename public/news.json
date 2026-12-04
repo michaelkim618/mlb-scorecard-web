@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T21:34:16.403807+00:00",
+  "updated_at": "2026-12-04T21:54:34.842990+00:00",
   "news": [
+    {
+      "title": "Astros announce coaching staff under Ausmus for 2027",
+      "link": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nvriwewmijnx0nm32z6b",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian McTaggart",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T21:36:00+00:00",
+      "time_ago": "18m ago"
+    },
     {
       "title": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
       "link": "https://www.mlb.com/news/cito-gaston-hall-of-fame-case",
@@ -12,19 +25,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-04T20:37:37+00:00",
-      "time_ago": "56m ago"
-    },
-    {
-      "title": "Astros announce coaching staff under Ausmus for 2027",
-      "link": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nvriwewmijnx0nm32z6b",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brian McTaggart",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-04T20:08:19+00:00",
       "time_ago": "1h ago"
     },
     {
