@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-04T16:08:57.326530+00:00",
+  "updated_at": "2026-12-04T16:41:05.592815+00:00",
   "news": [
+    {
+      "title": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
+      "link": "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796259784/mlb/fr4hludsnd9zg1grupkk",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony DiComo",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T16:20:38+00:00",
+      "time_ago": "20m ago"
+    },
+    {
+      "title": "The 18th-inning swing that still holds special place in Astros history",
+      "link": "https://www.mlb.com/news/remembering-chris-burke-homer-in-game-4-of-2005-nlds",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/so138gh1gksiwrwmsqlt",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian McTaggart",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T16:12:44+00:00",
+      "time_ago": "28m ago"
+    },
+    {
+      "title": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
+      "link": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/efk3aygrwb51ayuiqfu5",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Benjamin Hill",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T15:03:06+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Buehrle didn't need flash to be worthy of Hall of Fame",
+      "link": "https://www.mlb.com/news/mark-buehrle-career-hall-of-fame-worthy",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ojqithaweshv5upewges",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Mike Lupica",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-04T11:15:00+00:00",
+      "time_ago": "5h ago"
+    },
     {
       "title": "The best baseball players born on Dec. 4",
       "link": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
@@ -25,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-04T04:23:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "Australian Baseball League now available on MLB.TV",
@@ -51,58 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-02T05:30:00+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "title": "Every team's retired numbers",
-      "link": "https://www.mlb.com/news/every-mlb-team-s-retired-numbers-c300753386",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zqe8yvnxm3a9af79vsan",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-02T05:30:00+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "title": "Best debut season in each team's history",
-      "link": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qfix2ki7bppw2loqyp3t",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-02T05:30:00+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "title": "1 guy you forgot was ever on your favorite team",
-      "link": "https://www.mlb.com/news/each-mlb-team-s-players-you-forgot-played-for-them",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/fhqxtslolw90zjzudf8t",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-02T05:30:00+00:00",
-      "time_ago": "2d ago"
-    },
-    {
-      "title": "Posey, Lester headline 14 newcomers to Hall of Fame ballot",
-      "link": "https://www.mlb.com/news/2027-hall-of-fame-ballot-debuts",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/dr1yikrsghjyw0wj3rpg",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brian Murphy",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-01T18:44:00+00:00",
       "time_ago": "2d ago"
     }
   ]
