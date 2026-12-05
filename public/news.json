@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:59:15.535610+00:00",
+  "updated_at": "2026-12-05T22:06:27.480947+00:00",
   "news": [
     {
       "title": "Everything you need to know about Baseball Hall of Fame voting",
@@ -12,33 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-05T21:48:00+00:00",
-      "time_ago": "11m ago"
-    },
-    {
-      "title": "Padres, Mets and ... Twins!? MLB offseason winners and losers so far",
-      "link": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy",
-      "summary": "Who had the best -- and worst -- start to free agency before baseball shut down? Here's what stood out.",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1755201_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-05T13:33:01+00:00",
-      "time_ago": "8h ago"
-    },
-    {
-      "title": "The impact the lockout has on the free agent market",
-      "link": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market",
-      "summary": "Didn't sign by Dec. 1? Here's what could be in store whenever baseball returns.",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754627_2_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-12-05T13:33:01+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "18m ago"
     },
     {
       "title": "The best baseball players born on Dec. 5",
@@ -51,59 +25,85 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-05T05:00:00+00:00",
-      "time_ago": "16h ago"
+      "time_ago": "17h ago"
     },
     {
-      "title": "Sources: MLBPA to start stipend payments it says could last through 2028",
-      "link": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
-      "summary": "The MLBPA will pay players $225,000 if they opt in to its stipend program and told them there are funds to last through the end of the '28 season, sources said.",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F0430%2Fr694410_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-04T23:39:31+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "Pitchers treating winter training like regular offseason during lockout",
-      "link": "https://www.espn.com/mlb/story/_/id/50679189/pitchers-continue-training-mlb-lockout-hopes-play-2027",
-      "summary": "Pitchers are following their typical routines even though there is no telling when or if Opening Day might arrive.",
-      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0603%2Fr1667589_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
+      "title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
+      "link": "https://www.mlb.com/news/twins-double-a-affiliate-unveils-turbo-tubs-logos",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/vxz8pjccvdlppcpt5i8v",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Benjamin Hill",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-04T23:39:31+00:00",
-      "time_ago": "22h ago"
+      "pub_date": "2026-12-04T23:00:00+00:00",
+      "time_ago": "23h ago"
     },
     {
-      "title": "MLBPA head says players won't be bullied into accepting salary cap",
-      "link": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
-      "summary": "Hours after MLB owners started a lockout, the head of the MLBPA vowed the union won't be bullied into accepting the owners' salary-cap proposal.",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1216%2Fr952074_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
+      "title": "Former saves leader Estévez among 13 Giants non-roster invitees",
+      "link": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ky82vixfrkzjfqpbe50i",
+      "source": "MLB.com",
+      "source_color": "#002D72",
       "author": "",
+      "tag": "Roster",
+      "tag_color": "#0284C7",
+      "pub_date": "2026-12-04T22:13:31+00:00",
+      "time_ago": "23h ago"
+    },
+    {
+      "title": "Astros announce coaching staff under Ausmus for 2027",
+      "link": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nvriwewmijnx0nm32z6b",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian McTaggart",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-04T23:39:31+00:00",
-      "time_ago": "22h ago"
+      "pub_date": "2026-12-04T21:36:00+00:00",
+      "time_ago": "1d ago"
     },
     {
-      "title": "MLB locks out players as Manfred, union clash over salary cap",
-      "link": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
-      "summary": "MLB commissioner Rob Manfred and the players union traded barbs over the implementation of a salary cap shortly before the current CBA expired at midnight.",
-      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1753220_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-12-04T23:39:31+00:00",
-      "time_ago": "22h ago"
+      "title": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
+      "link": "https://www.mlb.com/news/cito-gaston-hall-of-fame-case",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zyatmnvtydhypf1mmzlq",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Keegan Matheson",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T20:37:37+00:00",
+      "time_ago": "1d ago"
+    },
+    {
+      "title": "6 reasons David Wright belongs in the Hall",
+      "link": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xxtaotqlhwjsyrt241y4",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Shanthi Sepe-Chepuru",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T18:00:00+00:00",
+      "time_ago": "1d ago"
+    },
+    {
+      "title": "1 memorable cult hero from every team",
+      "link": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/lwccmz3s81nitcmpf4il",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Matt Kelly and Paul Casella",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-04T17:08:00+00:00",
+      "time_ago": "1d ago"
     }
   ]
 }
