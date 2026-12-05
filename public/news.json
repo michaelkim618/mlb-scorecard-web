@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:57:48.542534+00:00",
+  "updated_at": "2026-12-05T03:12:55.565313+00:00",
   "news": [
     {
       "title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
@@ -12,7 +12,20 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-04T23:00:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "4h ago"
+    },
+    {
+      "title": "Former saves leader Estévez among 13 Giants non-roster invitees",
+      "link": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ky82vixfrkzjfqpbe50i",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "Roster",
+      "tag_color": "#0284C7",
+      "pub_date": "2026-12-04T22:13:31+00:00",
+      "time_ago": "4h ago"
     },
     {
       "title": "Astros announce coaching staff under Ausmus for 2027",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-04T18:00:00+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "1 memorable cult hero from every team",
@@ -64,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-04T17:08:00+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "10h ago"
     },
     {
       "title": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
@@ -90,19 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-04T16:12:44+00:00",
-      "time_ago": "10h ago"
-    },
-    {
-      "title": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
-      "link": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/efk3aygrwb51ayuiqfu5",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Benjamin Hill",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-04T15:03:06+00:00",
       "time_ago": "11h ago"
     }
   ]
