@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-07T12:42:09.978260+00:00",
+  "updated_at": "2026-12-07T13:59:43.236878+00:00",
   "news": [
     {
       "title": "MLB’s first live event heads to India in MLBx: Mumbai all-access show",
       "link": "https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
       "summary": "",
-      "image": "https://images.ctfassets.net/iiozhi00a8lc/7rLiL2FzRtYvRA6WljKhNY/359c3d0e14e8deced16d006ecb2f4218/mlb_fallback_2.jpg",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/sglwvhxk4xsjm7dwevow",
       "source": "MLB.com",
       "source_color": "#002D72",
       "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T12:29:50+00:00",
-      "time_ago": "12m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "The best baseball players born on Dec. 7",
@@ -25,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T05:00:00+00:00",
-      "time_ago": "7h ago"
+      "time_ago": "8h ago"
     },
     {
       "title": "How Bochy and Baker stack up among the game’s legendary managers",
@@ -38,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T04:11:22+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "Baker to be enshrined in Hall of Fame following one-of-a-kind baseball career",
@@ -51,7 +51,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-07T03:13:59+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "10h ago"
     },
     {
       "title": "The L.A. Browns? How one day in '41 changed MLB",
@@ -64,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T03:00:00+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "10h ago"
     },
     {
       "title": "Four-time World Series champ Bochy earns spot in Cooperstown",
@@ -77,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T02:45:40+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "11h ago"
     },
     {
       "title": "Every manager to reach 2,000 wins",
@@ -90,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T02:30:00+00:00",
-      "time_ago": "10h ago"
+      "time_ago": "11h ago"
     },
     {
       "title": "Everything you need to know about Baseball Hall of Fame voting",
@@ -103,7 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-07T01:52:00+00:00",
-      "time_ago": "10h ago"
+      "time_ago": "12h ago"
     }
   ]
 }
