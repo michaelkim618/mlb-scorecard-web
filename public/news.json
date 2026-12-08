@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:51:35.353818+00:00",
+  "updated_at": "2026-12-08T03:07:14.915958+00:00",
   "news": [
     {
       "title": "Warriors coach Kerr shouts out Baker, Bochy for HOF nods",
@@ -12,7 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-08T02:26:28+00:00",
-      "time_ago": "25m ago"
+      "time_ago": "40m ago"
     },
     {
       "title": "Hall call renders Baker, Bochy speechless — and grateful",
@@ -25,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-08T02:24:03+00:00",
-      "time_ago": "27m ago"
+      "time_ago": "43m ago"
     },
     {
       "title": "Cooperstown is getting a whole lot cooler thanks to Dusty, toothpicks and all",
@@ -80,30 +80,30 @@
       "time_ago": "4h ago"
     },
     {
-      "title": "Sports betting scandal timeline: From the repeal of PASPA to Emmanuel Clase",
-      "link": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1102%2Fsports_betting_scandal_v2_1296x729.png",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
+      "title": "Clase found guilty on all counts in betting scheme",
+      "link": "https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/r1t10rt4ademvow80o5a",
+      "source": "MLB.com",
+      "source_color": "#002D72",
       "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-07T19:37:22+00:00",
+      "pub_date": "2026-12-07T19:16:24+00:00",
       "time_ago": "7h ago"
     },
     {
-      "title": "Megadeals, fistfights and throwing the commish out at home: Why we'll miss the winter meetings",
-      "link": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout",
-      "summary": "MLB's signature offseason event would have started today. Because of the lockout, all we have are our memories.",
-      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1204%2Fr1755583_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-12-07T19:36:47+00:00",
-      "time_ago": "7h ago"
+      "title": "'A player's manager if there ever was one,' Dusty gets his flowers from former Nats",
+      "link": "https://www.mlb.com/news/former-nationals-react-dusty-baker-elected-to-hall-of-fame",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/tpvtj0uud4wvcrz7eawj",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jessica Camerato",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-07T18:53:48+00:00",
+      "time_ago": "8h ago"
     }
   ]
 }
