@@ -1,32 +1,6 @@
 {
-  "updated_at": "2026-12-09T07:52:37.698206+00:00",
+  "updated_at": "2026-12-09T10:23:49.237697+00:00",
   "news": [
-    {
-      "title": "Best fits and sleeper teams for the biggest remaining MLB free agents",
-      "link": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
-      "summary": "These six players are still on the board. Here's the case for -- and against -- each of them.",
-      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756948_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-09T07:32:54+00:00",
-      "time_ago": "19m ago"
-    },
-    {
-      "title": "Padres, Mets and ... Twins!? MLB offseason winners and losers so far",
-      "link": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy",
-      "summary": "Who had the best -- and worst -- start to free agency before baseball shut down? Here's what stood out.",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1755201_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-09T07:32:54+00:00",
-      "time_ago": "19m ago"
-    },
     {
       "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
       "link": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
@@ -38,7 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T05:00:00+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "From 25-game winner to naval hero",
@@ -51,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T05:00:00+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "Crime Dog part of multiple history-making trades",
@@ -64,7 +38,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-09T05:00:00+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "MLB, MLBPA scheduled to meet on Thursday",
@@ -77,33 +51,59 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T04:00:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "6h ago"
     },
     {
-      "title": "MLB, MLBPA set to resume bargaining meetings Thursday at commissioner's office",
-      "link": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
-      "summary": "With a meeting slated to be held at the commissioner's office, Major League Baseball and its players' association plan to resume bargaining Thursday for the first time since owners locked out the unio...",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757501_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
+      "title": "Flying bags, ump bumps, midgame naps: The Reds' wildest ejections",
+      "link": "https://www.mlb.com/news/reds-most-memorable-ejections",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pndtkvps5pb9bbepmkeb",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Mark Sheldon",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-08T23:20:50+00:00",
-      "time_ago": "8h ago"
+      "pub_date": "2026-12-08T19:41:06+00:00",
+      "time_ago": "14h ago"
     },
     {
-      "title": "Guardians' Clase rigged pitches, Ortiz conspired to launder money, jury finds",
-      "link": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
-      "summary": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
-      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756932_2_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
+      "title": "Scott Miller posthumously honored with BBWAA Career Excellence Award",
+      "link": "https://www.mlb.com/news/scott-miller-wins-bbwaa-career-excellence-award",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/o5szbvd6bivutbid6tsu",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Mark Feinsand",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-08T18:34:31+00:00",
+      "time_ago": "15h ago"
+    },
+    {
+      "title": "Japanese fireballer gets first look at hoped-for future home in Bronx",
+      "link": "https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796749190/mlb/dbsqgpsagdpzfjhxnalx",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Bryan Hoch",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-08T23:20:50+00:00",
-      "time_ago": "8h ago"
+      "pub_date": "2026-12-08T18:03:00+00:00",
+      "time_ago": "16h ago"
+    },
+    {
+      "title": "The day that Johan Santana tried to save the Mets' season",
+      "link": "https://www.mlb.com/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/iddhvf15hecaciwoei8d",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jared Greenspan",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-08T15:30:19+00:00",
+      "time_ago": "18h ago"
     }
   ]
 }
