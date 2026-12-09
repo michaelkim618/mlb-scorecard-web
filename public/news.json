@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T18:12:40.729557+00:00",
+  "updated_at": "2026-12-09T18:44:51.426763+00:00",
   "news": [
+    {
+      "title": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
+      "link": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/psz6x3pqqq1mtmpb2bar",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Hall of Fame",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-09T17:15:59+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "Joe Espada returns to Yanks as senior director of baseball development",
       "link": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T16:28:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T15:37:34+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "3h ago"
     },
     {
       "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
@@ -90,19 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-08T19:41:06+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "Scott Miller posthumously honored with BBWAA Career Excellence Award",
-      "link": "https://www.mlb.com/news/scott-miller-wins-bbwaa-career-excellence-award",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/o5szbvd6bivutbid6tsu",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Mark Feinsand",
-      "tag": "Award",
-      "tag_color": "#16A34A",
-      "pub_date": "2026-12-08T18:34:31+00:00",
       "time_ago": "23h ago"
     }
   ]
