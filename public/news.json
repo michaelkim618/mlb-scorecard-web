@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-09T18:44:51.426763+00:00",
+  "updated_at": "2026-12-09T19:25:54.702821+00:00",
   "news": [
+    {
+      "title": "Listen LIVE: Minor League phase of Rule 5 Draft",
+      "link": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nnn6i9tzeaeo9nir9cfd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Ben Weinrib",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-09T19:13:00+00:00",
+      "time_ago": "12m ago"
+    },
     {
       "title": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
       "link": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
@@ -8,11 +21,11 @@
       "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/psz6x3pqqq1mtmpb2bar",
       "source": "MLB.com",
       "source_color": "#002D72",
-      "author": "Hall of Fame",
+      "author": "Jordan Bastian",
       "tag": "Award",
       "tag_color": "#16A34A",
-      "pub_date": "2026-12-09T17:15:59+00:00",
-      "time_ago": "1h ago"
+      "pub_date": "2026-12-09T18:35:00+00:00",
+      "time_ago": "50m ago"
     },
     {
       "title": "Joe Espada returns to Yanks as senior director of baseball development",
@@ -41,19 +54,6 @@
       "time_ago": "3h ago"
     },
     {
-      "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
-      "link": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gouop36nd2h0jzeubr2l",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jonathan Mayo",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-09T05:00:00+00:00",
-      "time_ago": "13h ago"
-    },
-    {
       "title": "From 25-game winner to naval hero",
       "link": "https://www.mlb.com/news/bob-feller-enlists-in-navy-for-world-war-ii",
       "summary": "Two days after Pearl Harbor, Bob Feller enlisted in the Navy",
@@ -64,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T05:00:00+00:00",
-      "time_ago": "13h ago"
+      "time_ago": "14h ago"
     },
     {
       "title": "Crime Dog part of multiple history-making trades",
@@ -77,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-09T05:00:00+00:00",
-      "time_ago": "13h ago"
+      "time_ago": "14h ago"
     },
     {
       "title": "MLB, MLBPA scheduled to meet on Thursday",
@@ -90,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T04:00:00+00:00",
-      "time_ago": "14h ago"
+      "time_ago": "15h ago"
     },
     {
       "title": "Flying bags, ump bumps, midgame naps: The Reds' wildest ejections",
