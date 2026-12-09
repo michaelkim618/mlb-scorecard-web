@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-09T07:26:06.182361+00:00",
+  "updated_at": "2026-12-09T07:52:37.698206+00:00",
   "news": [
+    {
+      "title": "Best fits and sleeper teams for the biggest remaining MLB free agents",
+      "link": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
+      "summary": "These six players are still on the board. Here's the case for -- and against -- each of them.",
+      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756948_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-09T07:32:54+00:00",
+      "time_ago": "19m ago"
+    },
+    {
+      "title": "Padres, Mets and ... Twins!? MLB offseason winners and losers so far",
+      "link": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy",
+      "summary": "Who had the best -- and worst -- start to free agency before baseball shut down? Here's what stood out.",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1755201_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-09T07:32:54+00:00",
+      "time_ago": "19m ago"
+    },
     {
       "title": "The Minor League phase of the Rule 5 Draft is today -- here’s what to know",
       "link": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
@@ -76,32 +102,6 @@
       "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-08T23:20:50+00:00",
-      "time_ago": "8h ago"
-    },
-    {
-      "title": "Late writer Scott Miller wins BBWAA Career Excellence Award",
-      "link": "https://www.espn.com/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award",
-      "summary": "A year after his death, reporter and author Scott Miller was voted the BBWAA Career Excellence Award winner for his contributions to baseball writing.",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2015%2F0802%2Fmlb_baseball_b1_1296x729.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Award",
-      "tag_color": "#16A34A",
-      "pub_date": "2026-12-08T23:20:50+00:00",
-      "time_ago": "8h ago"
-    },
-    {
-      "title": "Report: MLB drug testing program on hold after expiration of union deal",
-      "link": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report",
-      "summary": "MLB and the players' association have suspended drug testing following the expiration of their drug program, according to a report.",
-      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0308%2Fr983740_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
       "pub_date": "2026-12-08T23:20:50+00:00",
       "time_ago": "8h ago"
     }
