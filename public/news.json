@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T22:06:54.842938+00:00",
+  "updated_at": "2026-12-10T23:17:48.749138+00:00",
   "news": [
+    {
+      "title": "Ethan Wilson honored with Fishel Award for PR excellence",
+      "link": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/kysf2aydbmzeqcbrbn5x",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony DiComo",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-10T22:51:08+00:00",
+      "time_ago": "26m ago"
+    },
     {
       "title": "MLB, MLBPA hold first post-lockout bargaining session",
       "link": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T21:35:46+00:00",
-      "time_ago": "31m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Best debut season in each team's history",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T15:31:00+00:00",
-      "time_ago": "6h ago"
+      "time_ago": "7h ago"
     },
     {
       "title": "The youngest ranked hitting prospect in each farm system",
@@ -38,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T15:15:00+00:00",
-      "time_ago": "6h ago"
+      "time_ago": "8h ago"
     },
     {
       "title": "A's take familiar face in Pérez in Minors phase of Rule 5 Draft",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T01:24:25+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "21h ago"
     },
     {
       "title": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
@@ -64,7 +77,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-10T01:19:00+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "21h ago"
     },
     {
       "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
@@ -77,7 +90,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-10T00:09:37+00:00",
-      "time_ago": "21h ago"
+      "time_ago": "23h ago"
     },
     {
       "title": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
@@ -90,20 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T23:39:34+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "A banner year for giving: Brewers raise record $7.3 million",
-      "link": "https://www.mlb.com/news/brewers-community-foundation-record-fundraising-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/vlrq4petawrexiosw7tf",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Adam McCalvy",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-09T23:27:32+00:00",
-      "time_ago": "22h ago"
+      "time_ago": "23h ago"
     }
   ]
 }
