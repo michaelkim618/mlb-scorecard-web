@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T17:04:00.780891+00:00",
+  "updated_at": "2026-12-10T17:45:04.001868+00:00",
   "news": [
+    {
+      "title": "Best debut season in each team's history",
+      "link": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qfix2ki7bppw2loqyp3t",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-10T15:31:00+00:00",
+      "time_ago": "2h ago"
+    },
     {
       "title": "The youngest ranked hitting prospect in each farm system",
       "link": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T15:15:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "A's take familiar face in Pérez in Minors phase of Rule 5 Draft",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T01:24:25+00:00",
-      "time_ago": "15h ago"
+      "time_ago": "16h ago"
     },
     {
       "title": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
@@ -38,7 +51,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-10T01:19:00+00:00",
-      "time_ago": "15h ago"
+      "time_ago": "16h ago"
     },
     {
       "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
@@ -51,7 +64,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-10T00:09:37+00:00",
-      "time_ago": "16h ago"
+      "time_ago": "17h ago"
     },
     {
       "title": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
@@ -64,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T23:39:34+00:00",
-      "time_ago": "17h ago"
+      "time_ago": "18h ago"
     },
     {
       "title": "A banner year for giving: Brewers raise record $7.3 million",
@@ -77,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T23:27:32+00:00",
-      "time_ago": "17h ago"
+      "time_ago": "18h ago"
     },
     {
       "title": "Complete results of the 2026 Rule 5 Draft",
@@ -90,19 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-09T20:58:00+00:00",
-      "time_ago": "20h ago"
-    },
-    {
-      "title": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-      "link": "https://www.mlb.com/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/zfv3vjdamfkrykrsywkl",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Todd Zolecki",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-09T20:42:09+00:00",
       "time_ago": "20h ago"
     }
   ]
