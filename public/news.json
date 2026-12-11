@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-11T00:25:21.526106+00:00",
+  "updated_at": "2026-12-11T01:10:55.698831+00:00",
   "news": [
+    {
+      "title": "Astros finalize 2027 coaching staff",
+      "link": "https://www.mlb.com/news/astros-2027-major-league-coaching-staff",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/iwoin9wkm3q59tall0re",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian McTaggart",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-11T00:35:00+00:00",
+      "time_ago": "35m ago"
+    },
     {
       "title": "Ethan Wilson honored with Fishel Award for PR excellence",
       "link": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
@@ -12,7 +25,7 @@
       "tag": "Award",
       "tag_color": "#16A34A",
       "pub_date": "2026-12-10T22:51:08+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "MLB, MLBPA hold first post-lockout bargaining session",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T21:35:46+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "3h ago"
     },
     {
       "title": "Best debut season in each team's history",
@@ -38,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-10T15:31:00+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "The youngest ranked hitting prospect in each farm system",
@@ -90,19 +103,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-10T00:09:37+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
-      "link": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796858107/mlb/gnkep343fylh21bjszl1",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Thomas Harding",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-09T23:39:34+00:00",
       "time_ago": "1d ago"
     }
   ]
