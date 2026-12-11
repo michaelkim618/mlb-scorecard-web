@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:09:01.263873+00:00",
+  "updated_at": "2026-12-11T08:20:04.664582+00:00",
   "news": [
     {
       "title": "60 wins in a season? Old Hoss one of a kind",
@@ -41,69 +41,69 @@
       "time_ago": "7h ago"
     },
     {
-      "title": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
-      "link": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
-      "summary": "MLB and the MLBPA met Thursday for the first time since the lockout, but there was no movement on the salary cap issue or the reduction of regular-season games.",
-      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0309%2Fr984171_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
+      "title": "Ethan Wilson honored with Fishel Award for PR excellence",
+      "link": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/kysf2aydbmzeqcbrbn5x",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony DiComo",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-10T22:51:08+00:00",
+      "time_ago": "9h ago"
+    },
+    {
+      "title": "MLB, MLBPA hold first post-lockout bargaining session",
+      "link": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/c5qcp0ykr6wd6sjfha6u",
+      "source": "MLB.com",
+      "source_color": "#002D72",
       "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-10T23:28:43+00:00",
-      "time_ago": "8h ago"
+      "pub_date": "2026-12-10T21:35:46+00:00",
+      "time_ago": "10h ago"
     },
     {
-      "title": "U.S. representatives question Manfred, urge league to 'bargain in good faith'",
-      "link": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout",
-      "summary": "Twelve Democratic members of the U.S. House of Representatives sent a letter to MLB commissioner Rob Manfred on Thursday.",
-      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F0501%2Fr694543_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-10T23:28:43+00:00",
-      "time_ago": "8h ago"
+      "title": "How Dave Parker won the Pirates' first (and only) All-Star Game MVP",
+      "link": "https://www.mlb.com/news/dave-parker-wins-all-star-game-mvp",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/isqyw2kxhq3kfsmvvssn",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Aiden Stepansky",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-10T20:01:47+00:00",
+      "time_ago": "12h ago"
     },
     {
-      "title": "Cactus League letter to Manfred warns of lockout's economic toll on Arizona",
-      "link": "https://www.espn.com/mlb/story/_/id/50746100/cactus-league-letter-warns-mlb-lockout-impact-arizona",
-      "summary": "The Cactus League and Arizona Gov. Katie Hobbs sent a letter to MLB commissioner Rob Manfred saying a disruption of spring training would severely damage the state's tourism economy.",
-      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754342_1024x576_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-10T23:28:43+00:00",
-      "time_ago": "8h ago"
-    },
-    {
-      "title": "Bally's Corp. files lawsuit against Athletics over stadium funding issues",
-      "link": "https://www.espn.com/mlb/story/_/id/50737578/bally-corp-sues-athletics-las-vegas-stadium-issues",
-      "summary": "Bally's Corp. has filed a lawsuit in Delaware against the Athletics after funding fell through on a $250 million plaza entrance for the club's Las Vegas stadium.",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1021%2Fr1403854_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
+      "title": "To make up for a mistake earlier that day, he hit 4 homers",
+      "link": "https://www.mlb.com/news/mark-whiten-four-homer-game",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qpwvrknydzyzfhd6f3w1",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Will Leitch",
       "tag": "Highlight",
       "tag_color": "#D97706",
-      "pub_date": "2026-12-10T23:28:43+00:00",
-      "time_ago": "8h ago"
+      "pub_date": "2026-12-10T19:57:44+00:00",
+      "time_ago": "12h ago"
     },
     {
-      "title": "Guardians' Clase rigged pitches, Ortiz conspired to launder money, jury finds",
-      "link": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
-      "summary": "A jury on Monday found Cleveland Guardians pitcher Emmanuel Clase guilty of conspiring with bettors to rig pitches, some in exchange for kickbacks.",
-      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756932_2_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
+      "title": "Best debut season in each team's history",
+      "link": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qfix2ki7bppw2loqyp3t",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-10T23:28:43+00:00",
-      "time_ago": "8h ago"
+      "pub_date": "2026-12-10T15:31:00+00:00",
+      "time_ago": "16h ago"
     }
   ]
 }
