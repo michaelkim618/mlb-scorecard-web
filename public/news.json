@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-11T18:28:53.277672+00:00",
+  "updated_at": "2026-12-11T19:04:55.321685+00:00",
   "news": [
+    {
+      "title": "Big Mo prefaced Papi when he capped monster rally with walk-off slam",
+      "link": "https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1796939273/mlb/swdsanywnir9x8bd0jh5",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Ian Browne",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-11T18:33:35+00:00",
+      "time_ago": "31m ago"
+    },
+    {
+      "title": "Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87",
+      "link": "https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nufeifo9pryomojofoko",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Mark Sheldon",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-11T18:17:23+00:00",
+      "time_ago": "47m ago"
+    },
+    {
+      "title": "Exploring the ripple effects of blockbuster that brought Miggy to Detroit",
+      "link": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ubnv2jieenamnojeaoor",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jason Beck",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-11T18:15:48+00:00",
+      "time_ago": "49m ago"
+    },
+    {
+      "title": "Were these the 9 greatest Minor League promos of the 2026 season?",
+      "link": "https://www.mlb.com/news/top-9-best-minor-league-baseball-promos-of-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bjs2ubuzr8uybxtnclua",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Benjamin Hill",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-11T15:33:12+00:00",
+      "time_ago": "3h ago"
+    },
     {
       "title": "60 wins in a season? Old Hoss one of a kind",
       "link": "https://www.mlb.com/news/old-hoss-radbourn-unbreakable-baseball-records",
@@ -25,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-11T05:00:00+00:00",
-      "time_ago": "13h ago"
+      "time_ago": "14h ago"
     },
     {
       "title": "Astros finalize 2027 coaching staff",
@@ -38,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-11T00:35:00+00:00",
-      "time_ago": "17h ago"
+      "time_ago": "18h ago"
     },
     {
       "title": "Ethan Wilson honored with Fishel Award for PR excellence",
@@ -51,59 +103,7 @@
       "tag": "Award",
       "tag_color": "#16A34A",
       "pub_date": "2026-12-10T22:51:08+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "title": "MLB, MLBPA hold first post-lockout bargaining session",
-      "link": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/c5qcp0ykr6wd6sjfha6u",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-10T21:35:46+00:00",
       "time_ago": "20h ago"
-    },
-    {
-      "title": "How Dave Parker won the Pirates' first (and only) All-Star Game MVP",
-      "link": "https://www.mlb.com/news/dave-parker-wins-all-star-game-mvp",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/isqyw2kxhq3kfsmvvssn",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Aiden Stepansky",
-      "tag": "Award",
-      "tag_color": "#16A34A",
-      "pub_date": "2026-12-10T20:01:47+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "To make up for a mistake earlier that day, he hit 4 homers",
-      "link": "https://www.mlb.com/news/mark-whiten-four-homer-game",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qpwvrknydzyzfhd6f3w1",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Will Leitch",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-10T19:57:44+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "Best debut season in each team's history",
-      "link": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qfix2ki7bppw2loqyp3t",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-10T15:31:00+00:00",
-      "time_ago": "1d ago"
     }
   ]
 }
