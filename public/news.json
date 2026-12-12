@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-12T01:13:57.312399+00:00",
+  "updated_at": "2026-12-12T06:25:17.101105+00:00",
   "news": [
+    {
+      "title": "A multiyear deal for a 47-year-old?!",
+      "link": "https://www.mlb.com/news/julio-franco-signs-with-mets",
+      "summary": "We'll never see anyone like Julio Franco again",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/v1638991654/mlb/jnjk5lt23tvxw1wcjxt5",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Matt Monagan",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-12T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "The best baseball players born on Dec. 12",
+      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-12",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/shewuv7rfhuecqmq4dch",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Adam McCalvy",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-12T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "Why Maroth's 21-loss season might never be matched",
       "link": "https://www.mlb.com/news/mike-maroth-baseball-last-20-game-loser",
@@ -12,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-11T22:40:52+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "7h ago"
     },
     {
       "title": "Inbox: Which prospects could climb onto the Top 100 list?",
@@ -25,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-11T21:02:00+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "How Rocky Colavito somehow became the most popular athlete in South Dakota",
@@ -38,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-11T20:21:10+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "10h ago"
     },
     {
       "title": "Why Jon Lester is a deserving Hall of Fame candidate",
@@ -51,7 +77,20 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-11T20:15:50+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "10h ago"
+    },
+    {
+      "title": "Twins add to coaching staff, bolster Minor League depth",
+      "link": "https://www.mlb.com/news/twins-offseason-notes-coaching-staff-minor-league-signings",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nl46ahh0m04isjwcwkjz",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Matthew Leach",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-11T19:15:25+00:00",
+      "time_ago": "11h ago"
     },
     {
       "title": "Big Mo prefaced Papi when he capped monster rally with walk-off slam",
@@ -64,46 +103,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-11T18:33:35+00:00",
-      "time_ago": "6h ago"
-    },
-    {
-      "title": "Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87",
-      "link": "https://www.mlb.com/news/leo-cardenas-reds-hall-of-famer-dies",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/nufeifo9pryomojofoko",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Mark Sheldon",
-      "tag": "Award",
-      "tag_color": "#16A34A",
-      "pub_date": "2026-12-11T18:17:23+00:00",
-      "time_ago": "6h ago"
-    },
-    {
-      "title": "Exploring the ripple effects of blockbuster that brought Miggy to Detroit",
-      "link": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ubnv2jieenamnojeaoor",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jason Beck",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-11T18:15:48+00:00",
-      "time_ago": "6h ago"
-    },
-    {
-      "title": "Were these the 9 greatest Minor League promos of the 2026 season?",
-      "link": "https://www.mlb.com/news/top-9-best-minor-league-baseball-promos-of-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bjs2ubuzr8uybxtnclua",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Benjamin Hill",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-11T15:33:12+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "11h ago"
     }
   ]
 }
