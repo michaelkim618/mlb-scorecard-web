@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T04:54:55.761740+00:00",
+  "updated_at": "2026-12-14T05:13:28.613218+00:00",
   "news": [
+    {
+      "title": "The best baseball players born on Dec. 14",
+      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-14",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/qw1ld0qu6chbqznayjcy",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Scott Chiusano",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-14T05:05:00+00:00",
+      "time_ago": "8m ago"
+    },
     {
       "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
       "link": "https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
@@ -13,6 +26,19 @@
       "tag_color": "#D97706",
       "pub_date": "2026-12-14T03:51:39+00:00",
       "time_ago": "1h ago"
+    },
+    {
+      "title": "10 moments that defined Biggio's career",
+      "link": "https://www.mlb.com/news/craig-biggio-s-top-moments",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/zzxdnb8aej1mytry7io9",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian McTaggart",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-13T22:40:00+00:00",
+      "time_ago": "6h ago"
     },
     {
       "title": "Remembering the Dodgers' famous '4+1' game",
@@ -77,33 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-13T15:10:00+00:00",
-      "time_ago": "13h ago"
-    },
-    {
-      "title": "MLB helps make 'Winter Wishes' come true for Boys & Girls Club",
-      "link": "https://www.mlb.com/news/mlb-together-gives-holiday-gifts-at-boys-girls-club-2026",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/q5rms0eacmjtrdan6luj",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Miles Schachner",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-13T14:38:40+00:00",
       "time_ago": "14h ago"
-    },
-    {
-      "title": "Hall of Famer Fergie Jenkins' top 10 moments",
-      "link": "https://www.mlb.com/news/fergie-jenkins-best-moments",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/cf94qyoi73obw2kn7rfh",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-13T05:00:00+00:00",
-      "time_ago": "23h ago"
     }
   ]
 }
