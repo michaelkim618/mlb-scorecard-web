@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-14T23:04:19.069896+00:00",
+  "updated_at": "2026-12-15T00:52:30.100319+00:00",
   "news": [
+    {
+      "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
+      "link": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/t6eltqfalwbcvrqorepz",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "MLB.com",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-14T23:27:43+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
       "link": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T19:35:28+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "His curveball was a perfect pitch. Now he's going for perfect pitch on 'The Voice'",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T16:34:51+00:00",
-      "time_ago": "6h ago"
+      "time_ago": "8h ago"
     },
     {
       "title": "The best first baseman in every team's history",
@@ -38,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T15:51:00+00:00",
-      "time_ago": "7h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "Mariano Rivera and Barry Bonds faced off one time. Here's what happened",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T15:23:32+00:00",
-      "time_ago": "7h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "The best baseball players born on Dec. 14",
@@ -64,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T05:05:00+00:00",
-      "time_ago": "17h ago"
+      "time_ago": "19h ago"
     },
     {
       "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
@@ -77,7 +90,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-14T03:51:39+00:00",
-      "time_ago": "19h ago"
+      "time_ago": "21h ago"
     },
     {
       "title": "10 moments that defined Biggio's career",
@@ -90,19 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-13T22:40:00+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "Remembering the Dodgers' famous '4+1' game",
-      "link": "https://www.mlb.com/news/dodgers-four-straight-homers-walk-off-win-in-2006",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/rwip5mtgjdagkywrmkgp",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brent Maguire",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-13T22:38:00+00:00",
       "time_ago": "1d ago"
     }
   ]
