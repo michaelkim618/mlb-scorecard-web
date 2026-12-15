@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:18:45.111106+00:00",
+  "updated_at": "2026-12-15T21:56:52.366610+00:00",
   "news": [
     {
       "title": "Rays take big steps toward ballpark groundbreaking",
@@ -12,7 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-15T20:46:21+00:00",
-      "time_ago": "32m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Phillies announce personnel moves in player development department",
@@ -25,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-15T17:44:53+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "4h ago"
     },
     {
       "title": "Italy's Classic run is inspiring country's baseball future",
@@ -38,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-15T17:40:45+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "4h ago"
     },
     {
       "title": "Piazza hit many impressive HRs in LA, but only one quite like this",
@@ -51,7 +51,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-15T15:26:32+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "The best baseball players born on Dec. 15",
@@ -90,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T23:27:43+00:00",
-      "time_ago": "21h ago"
+      "time_ago": "22h ago"
     },
     {
       "title": "Blyleven on hand for annual salute to veterans at Target Field",
@@ -103,7 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T22:36:08+00:00",
-      "time_ago": "22h ago"
+      "time_ago": "23h ago"
     }
   ]
 }
