@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T20:45:48.773898+00:00",
+  "updated_at": "2026-12-15T21:18:45.111106+00:00",
   "news": [
+    {
+      "title": "Rays take big steps toward ballpark groundbreaking",
+      "link": "https://www.mlb.com/news/rays-take-steps-toward-breaking-ground-on-new-stadium",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/egzz2i5ogh2gvpwyyzok",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Adam Berry",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-15T20:46:21+00:00",
+      "time_ago": "32m ago"
+    },
     {
       "title": "Phillies announce personnel moves in player development department",
       "link": "https://www.mlb.com/news/phillies-make-changes-to-player-development-staff",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-15T05:00:00+00:00",
-      "time_ago": "15h ago"
+      "time_ago": "16h ago"
     },
     {
       "title": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
@@ -64,7 +77,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-15T03:00:09+00:00",
-      "time_ago": "17h ago"
+      "time_ago": "18h ago"
     },
     {
       "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
@@ -91,19 +104,6 @@
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T22:36:08+00:00",
       "time_ago": "22h ago"
-    },
-    {
-      "title": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
-      "link": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/nhwc4yy53a0ond2n1rfe",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Will Leitch",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T19:35:28+00:00",
-      "time_ago": "1d ago"
     }
   ]
 }
