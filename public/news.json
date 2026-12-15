@@ -1,31 +1,18 @@
 {
-  "updated_at": "2026-12-15T03:53:27.861672+00:00",
+  "updated_at": "2026-12-15T04:35:00.015788+00:00",
   "news": [
     {
-      "title": "The most important date in MLB lockout? Why TV deadline could make or break 2027 season",
-      "link": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season",
-      "summary": "If the lockout lingers too long, MLB could lose billions. Here's what that means for baseball's labor war.",
-      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757327_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
+      "title": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
+      "link": "https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/up5rrze3fmbirjsvoymx",
+      "source": "MLB.com",
+      "source_color": "#002D72",
       "author": "",
-      "tag": "Trade",
-      "tag_color": "#7C3AED",
-      "pub_date": "2026-12-14T23:41:48+00:00",
-      "time_ago": "4h ago"
-    },
-    {
-      "title": "What's next in labor mess? When will baseball return? What we can learn from the last lockout",
-      "link": "https://www.espn.com/mlb/story/_/id/50714955/lockout-labor-cba-line-issues-lessons",
-      "summary": "Five years ago, baseball shut down for 99 days. Here's how history might repeat itself.",
-      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr995767_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T23:41:48+00:00",
-      "time_ago": "4h ago"
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-15T03:00:09+00:00",
+      "time_ago": "1h ago"
     },
     {
       "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
@@ -38,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T23:27:43+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
@@ -64,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T16:34:51+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "The best first baseman in every team's history",
@@ -90,20 +77,33 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T15:23:32+00:00",
-      "time_ago": "12h ago"
+      "time_ago": "13h ago"
     },
     {
-      "title": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 MLB teams stand",
-      "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
-      "summary": "We rate the offseason so far and break down what each club needs to do next.",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758135_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
-      "author": "",
+      "title": "The best baseball players born on Dec. 14",
+      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-14",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/qw1ld0qu6chbqznayjcy",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Scott Chiusano",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-14T14:26:34+00:00",
-      "time_ago": "13h ago"
+      "pub_date": "2026-12-14T05:05:00+00:00",
+      "time_ago": "23h ago"
+    },
+    {
+      "title": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
+      "link": "https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
+      "summary": "Tom Candiotti played Hoyt Wilhelm in film about Mantle-Maris HR race in 1961",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gphbpmelfdh5eshnvyec",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-14T03:51:39+00:00",
+      "time_ago": "1d ago"
     }
   ]
 }
