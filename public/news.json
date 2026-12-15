@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-15T15:31:15.129560+00:00",
+  "updated_at": "2026-12-15T15:51:46.598004+00:00",
   "news": [
+    {
+      "title": "State of the NL Central: Will PCA be division MVP? Winter's best move? Who's on the rise?",
+      "link": "https://www.espn.com/mlb/story/_/id/50781430/nl-central-state-brewers-cubs-pirates-cardinals-reds",
+      "summary": "Our weeklong state-of-the-division series continues with a division full of up-and-coming stars -- including the reigning champions.",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759967_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Standings",
+      "tag_color": "#0EA5E9",
+      "pub_date": "2026-12-15T13:05:06+00:00",
+      "time_ago": "2h ago"
+    },
+    {
+      "title": "NL East: Best move, biggest need, who's on the rise and more",
+      "link": "https://www.espn.com/mlb/story/_/id/50753616/nl-east-state-mets-phillies-braves-marlins-nationals",
+      "summary": "To kick off our weeklong state of the division series, we break down MLB's most star-studded division.",
+      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758761_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Standings",
+      "tag_color": "#0EA5E9",
+      "pub_date": "2026-12-15T13:05:06+00:00",
+      "time_ago": "2h ago"
+    },
     {
       "title": "The best baseball players born on Dec. 15",
       "link": "https://www.mlb.com/news/baseball-birthdays-for-december-15",
@@ -28,6 +54,32 @@
       "time_ago": "12h ago"
     },
     {
+      "title": "The most important date in MLB lockout? Why TV deadline could make or break 2027 season",
+      "link": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season",
+      "summary": "If the lockout lingers too long, MLB could lose billions. Here's what that means for baseball's labor war.",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757327_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-14T23:41:48+00:00",
+      "time_ago": "16h ago"
+    },
+    {
+      "title": "What's next in labor mess? When will baseball return? What we can learn from the last lockout",
+      "link": "https://www.espn.com/mlb/story/_/id/50714955/lockout-labor-cba-line-issues-lessons",
+      "summary": "Five years ago, baseball shut down for 99 days. Here's how history might repeat itself.",
+      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr995767_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-14T23:41:48+00:00",
+      "time_ago": "16h ago"
+    },
+    {
       "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
       "link": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
       "summary": "",
@@ -51,59 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-14T22:36:08+00:00",
-      "time_ago": "16h ago"
-    },
-    {
-      "title": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
-      "link": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/nhwc4yy53a0ond2n1rfe",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Will Leitch",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T19:35:28+00:00",
-      "time_ago": "19h ago"
-    },
-    {
-      "title": "Marlins finalize McCullough's coaching staff for 2027",
-      "link": "https://www.mlb.com/news/jose-ceballos-dillon-lawson-join-marlins-coaching-staff-for-2027",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797268716/mlb/c4bmmepcvsllcok9kjfw",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Christina De Nicola",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T17:36:52+00:00",
-      "time_ago": "21h ago"
-    },
-    {
-      "title": "His curveball was a perfect pitch. Now he's going for perfect pitch on 'The Voice'",
-      "link": "https://www.mlb.com/news/adam-wainwright-the-voice-celebrity-contestant",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/lrnu2tezw2zuleqz5abb",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Thomas Harrigan",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T16:34:51+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "The best first baseman in every team's history",
-      "link": "https://www.mlb.com/news/best-all-time-first-baseman-every-mlb-team",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/sgditncst9cutd7nhe9l",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T15:51:00+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "17h ago"
     }
   ]
 }
