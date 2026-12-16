@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T23:56:15.722279+00:00",
+  "updated_at": "2026-12-16T00:37:20.481714+00:00",
   "news": [
+    {
+      "title": "Who will be the No. 1 prospect in each system one year from now?",
+      "link": "https://www.mlb.com/news/predicting-each-team-s-top-prospect-at-end-of-2027",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qkf55muz5gdbkjfy1jrm",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Sam Dykstra",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-16T00:00:00+00:00",
+      "time_ago": "37m ago"
+    },
     {
       "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
       "link": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-15T22:23:49+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Rays take big steps toward ballpark groundbreaking",
@@ -64,7 +77,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-15T15:26:32+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "The best baseball players born on Dec. 15",
@@ -77,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-15T05:00:00+00:00",
-      "time_ago": "18h ago"
+      "time_ago": "19h ago"
     },
     {
       "title": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
@@ -90,20 +103,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-15T03:00:09+00:00",
-      "time_ago": "20h ago"
-    },
-    {
-      "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
-      "link": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/t6eltqfalwbcvrqorepz",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "MLB.com",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-14T23:27:43+00:00",
-      "time_ago": "1d ago"
+      "time_ago": "21h ago"
     }
   ]
 }
