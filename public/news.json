@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:09:43.271134+00:00",
+  "updated_at": "2026-12-16T23:20:01.485184+00:00",
   "news": [
     {
       "title": "Blue Jays' 9 international signings span 3 continents",
@@ -12,7 +12,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-16T22:18:00+00:00",
-      "time_ago": "51m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
@@ -103,7 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-16T02:11:53+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "21h ago"
     }
   ]
 }
