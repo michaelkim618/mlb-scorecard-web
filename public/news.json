@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:56:27.638127+00:00",
+  "updated_at": "2026-12-17T00:26:33.860842+00:00",
   "news": [
     {
       "title": "Blue Jays' 9 international signings span 3 continents",
@@ -12,7 +12,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-16T22:18:00+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "2h ago"
     },
     {
       "title": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
@@ -25,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-16T21:02:16+00:00",
-      "time_ago": "2h ago"
+      "time_ago": "3h ago"
     },
     {
       "title": "'Operation Holiday Joy' brings cheer to San Diego military families",
@@ -77,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-16T17:21:23+00:00",
-      "time_ago": "6h ago"
+      "time_ago": "7h ago"
     },
     {
       "title": "D.C. Council approves $410M in bonds for Nationals Park upgrades",
@@ -103,7 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-16T02:11:53+00:00",
-      "time_ago": "21h ago"
+      "time_ago": "22h ago"
     }
   ]
 }
