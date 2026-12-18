@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:29:23.819454+00:00",
+  "updated_at": "2026-12-18T23:50:37.056839+00:00",
   "news": [
     {
       "title": "Inbox: How valuable is Bucs top prospect Hernandez?",
@@ -25,7 +25,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-18T17:42:49+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "Murphy discusses all things Springsteen on E Street Radio",
@@ -93,17 +93,17 @@
       "time_ago": "9h ago"
     },
     {
-      "title": "NFL legend Marv Levy has unique place in Cubs history with WS attendance feat",
-      "link": "https://www.mlb.com/news/marv-levy-cubs-fandom-world-series-attendance",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zniznitceefilm5onkwl",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Scott Merkin",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T05:25:24+00:00",
-      "time_ago": "18h ago"
+      "title": "AL East: Judge an MVP? Blue Jays bounce back?",
+      "link": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays",
+      "summary": "The deepest division in baseball has sent a different team to the World Series each of the past three seasons.",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1760051_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-18T12:37:00+00:00",
+      "time_ago": "11h ago"
     }
   ]
 }
