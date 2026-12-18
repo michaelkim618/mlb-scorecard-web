@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-18T01:05:36.779624+00:00",
+  "updated_at": "2026-12-18T01:36:37.664179+00:00",
   "news": [
+    {
+      "title": "Babe Ruth's 'Called Shot' is still debated today",
+      "link": "https://www.mlb.com/news/john-thorn-on-babe-ruth-called-shot",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ticy8s5s2guqmshvhdey",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "John Thorn",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-18T01:31:34+00:00",
+      "time_ago": "5m ago"
+    },
+    {
+      "title": "Mets' Kids Holiday Party features gifts, cheer and some familiar faces",
+      "link": "https://www.mlb.com/news/mets-host-2026-kids-holiday-party",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797552934/mlb/kj2rvphmz4sydq5prccq",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Elizabeth Muratore",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-18T00:26:14+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "Each franchise's best homegrown Draft pick",
       "link": "https://www.mlb.com/news/best-draft-pick-for-every-major-league-team-c182546864",
@@ -12,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-17T21:15:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "4h ago"
     },
     {
       "title": "MLB, MLBPA hold second meeting since lockout",
@@ -38,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-17T03:10:51+00:00",
-      "time_ago": "21h ago"
+      "time_ago": "22h ago"
     },
     {
       "title": "The Man: Chase Utley's top 10 moments",
@@ -51,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-17T02:32:00+00:00",
-      "time_ago": "22h ago"
+      "time_ago": "23h ago"
     },
     {
       "title": "The youngest ranked pitching prospect in each farm system",
@@ -77,32 +103,6 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-16T22:18:00+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
-      "link": "https://www.mlb.com/news/connor-onion-on-unique-last-name-bill-raftery",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/s4ajuebkxtxjleoxjiht",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Scott Merkin",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-16T21:02:16+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "'Operation Holiday Joy' brings cheer to San Diego military families",
-      "link": "https://www.mlb.com/news/padres-hold-holiday-event-for-military-families-in-san-diego",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/aca4wkdjproy6dwsngoe",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "AJ Cassavell",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-16T20:32:29+00:00",
       "time_ago": "1d ago"
     }
   ]
