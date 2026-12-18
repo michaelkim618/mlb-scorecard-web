@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-18T14:44:24.776052+00:00",
+  "updated_at": "2026-12-18T18:00:45.885068+00:00",
   "news": [
+    {
+      "title": "Murphy discusses all things Springsteen on E Street Radio",
+      "link": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pm6jjke50enia7ahglbd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Dan Cichalski",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-18T17:20:59+00:00",
+      "time_ago": "39m ago"
+    },
+    {
+      "title": "The night Pedro outdueled the Rocket in a Yankee Stadium classic",
+      "link": "https://www.mlb.com/news/pedro-martinez-roger-clemens-2000-pitching-duel",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yo1fheuct96mm9mwbreo",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Ian Browne",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-18T15:05:06+00:00",
+      "time_ago": "2h ago"
+    },
+    {
+      "title": "These are the 9 weirdest stats, games and plays from the 2026 Minor League season",
+      "link": "https://www.mlb.com/news/crooked-numbers-weirdest-moments-from-2026-minor-league-season",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xhpv0vxjktssezpizg9g",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Benjamin Hill",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-18T15:02:25+00:00",
+      "time_ago": "2h ago"
+    },
+    {
+      "title": "Broglio-for-Brock will always hold a special place in Cards lore",
+      "link": "https://www.mlb.com/news/lou-brock-for-ernie-broglio-historic-deal",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/mphxu4yhor7bhxnrta6q",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Will Leitch",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-18T14:16:02+00:00",
+      "time_ago": "3h ago"
+    },
     {
       "title": "NFL legend Marv Levy has unique place in Cubs history with WS attendance feat",
       "link": "https://www.mlb.com/news/marv-levy-cubs-fandom-world-series-attendance",
@@ -12,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T05:25:24+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "Jocko Maxwell, the forgotten sports broadcasting great",
@@ -25,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T05:03:00+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "15 Ty Cobb facts baseball fans should know",
@@ -38,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T05:01:00+00:00",
-      "time_ago": "9h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "Each team's rep(s) on the 2027 Hall of Fame ballot",
@@ -51,59 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T05:00:00+00:00",
-      "time_ago": "9h ago"
-    },
-    {
-      "title": "Babe Ruth's 'Called Shot' is still debated today",
-      "link": "https://www.mlb.com/news/john-thorn-on-babe-ruth-called-shot",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ticy8s5s2guqmshvhdey",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "John Thorn",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T01:31:34+00:00",
       "time_ago": "13h ago"
-    },
-    {
-      "title": "Mets' Kids Holiday Party features gifts, cheer and some familiar faces",
-      "link": "https://www.mlb.com/news/mets-host-2026-kids-holiday-party",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797552934/mlb/kj2rvphmz4sydq5prccq",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Elizabeth Muratore",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T00:26:14+00:00",
-      "time_ago": "14h ago"
-    },
-    {
-      "title": "Each franchise's best homegrown Draft pick",
-      "link": "https://www.mlb.com/news/best-draft-pick-for-every-major-league-team-c182546864",
-      "summary": "A look at the most valuable drafted player for all 30 clubs",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/k7yez37alhxcdligxxto",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Joe Trezza, Andrew Simon and Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-17T21:15:00+00:00",
-      "time_ago": "17h ago"
-    },
-    {
-      "title": "MLB, MLBPA hold second meeting since lockout",
-      "link": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wpf4w3s0bm8lh0t6ylwe",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-17T18:39:26+00:00",
-      "time_ago": "20h ago"
     }
   ]
 }
