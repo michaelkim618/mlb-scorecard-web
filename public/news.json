@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:23:53.239438+00:00",
+  "updated_at": "2026-12-18T06:59:15.693316+00:00",
   "news": [
     {
       "title": "NFL legend Marv Levy has unique place in Cubs history with WS attendance feat",
@@ -12,7 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T05:25:24+00:00",
-      "time_ago": "58m ago"
+      "time_ago": "1h ago"
     },
     {
       "title": "Jocko Maxwell, the forgotten sports broadcasting great",
@@ -64,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T01:31:34+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "Mets' Kids Holiday Party features gifts, cheer and some familiar faces",
@@ -77,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-18T00:26:14+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "Each franchise's best homegrown Draft pick",
@@ -93,17 +93,17 @@
       "time_ago": "9h ago"
     },
     {
-      "title": "MLB lockout updates: Latest on where CBA negotiations stand",
-      "link": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
-      "summary": "Are the two sides talking? When will they meet again? Here's what you need to know during baseball's labor war.",
-      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760801_1296x729_16%2D9.jpg",
-      "source": "ESPN",
-      "source_color": "#D50A0A",
+      "title": "MLB, MLBPA hold second meeting since lockout",
+      "link": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/wpf4w3s0bm8lh0t6ylwe",
+      "source": "MLB.com",
+      "source_color": "#002D72",
       "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-17T20:42:16+00:00",
-      "time_ago": "9h ago"
+      "pub_date": "2026-12-17T18:39:26+00:00",
+      "time_ago": "12h ago"
     }
   ]
 }
