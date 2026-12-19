@@ -1,8 +1,73 @@
 {
-  "updated_at": "2026-12-19T13:53:43.991857+00:00",
+  "updated_at": "2026-12-19T17:29:53.166233+00:00",
   "news": [
     {
-      "title": "10 top moments from Al Kaline's career",
+      "title": "Looking back at Webb's 'Maddux' from Cy-winning '06 season",
+      "link": "https://www.mlb.com/news/brandon-webb-maddux-shutout-vs-cardinals",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/tkkc4bajtxnusywzqwam",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Steve Gilbert",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-19T17:20:47+00:00",
+      "time_ago": "9m ago"
+    },
+    {
+      "title": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 MLB teams stand",
+      "link": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
+      "summary": "We rate the offseason so far and break down what each club needs to do next.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758135_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-19T13:16:47+00:00",
+      "time_ago": "4h ago"
+    },
+    {
+      "title": "Biggest contender holes coming from free agent frenzy",
+      "link": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
+      "summary": "Here's who entered the MLB lockout with work left to do on the free agent and trade market.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757764_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-19T13:16:47+00:00",
+      "time_ago": "4h ago"
+    },
+    {
+      "title": "'That division stinks': State of the AL West, from best moves to biggest needs",
+      "link": "https://www.espn.com/mlb/story/_/id/50810378/al-west-state-mariners-rangers-astros-angels-athletics",
+      "summary": "To wrap up our state of the division series, we take a look at a group that finished under .500 -- and what it means for the future.",
+      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761243_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Standings",
+      "tag_color": "#0EA5E9",
+      "pub_date": "2026-12-19T13:16:00+00:00",
+      "time_ago": "4h ago"
+    },
+    {
+      "title": "AL Central: Is Cleveland still the class of the division?",
+      "link": "https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox",
+      "summary": "We look at a division with all five of its teams trying to win -- which hasn't always been the case.",
+      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761211_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Standings",
+      "tag_color": "#0EA5E9",
+      "pub_date": "2026-12-19T13:16:00+00:00",
+      "time_ago": "4h ago"
+    },
+    {
+      "title": "The moments that helped carry Kaline to the Hall of Fame",
       "link": "https://www.mlb.com/news/al-kaline-top-moments",
       "summary": "",
       "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/e6spspnq0lpgko8o2ian",
@@ -12,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T05:05:00+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "The best baseball players born on Dec. 19",
@@ -25,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T05:00:00+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
@@ -38,72 +103,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T04:34:29+00:00",
-      "time_ago": "9h ago"
-    },
-    {
-      "title": "MLB changing uniform policy for teams' local promotions",
-      "link": "https://www.mlb.com/news/mlb-uniforms-promotions",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xbdsmk8xvr35kpeipz5j",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony Castrovince",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T23:56:43+00:00",
-      "time_ago": "13h ago"
-    },
-    {
-      "title": "Inbox: How valuable is Bucs top prospect Hernandez?",
-      "link": "https://www.mlb.com/news/pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/gsz9qkcir6g0zu76syhu",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jim Callis",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T19:19:00+00:00",
-      "time_ago": "18h ago"
-    },
-    {
-      "title": "Looking back on the day Chris Davis crushed it from the mound",
-      "link": "https://www.mlb.com/news/chris-davis-pitches-in-relief-vs-red-sox",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/vsnobyov1b4usuvbxkzn",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jake Rill",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-18T17:42:49+00:00",
-      "time_ago": "20h ago"
-    },
-    {
-      "title": "Murphy discusses all things Springsteen on E Street Radio",
-      "link": "https://www.mlb.com/news/brewers-manager-pat-murphy-on-e-street-radio",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pm6jjke50enia7ahglbd",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Dan Cichalski",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T17:20:59+00:00",
-      "time_ago": "20h ago"
-    },
-    {
-      "title": "Choo's wild, and victorious, flock of seagulls moment",
-      "link": "https://www.mlb.com/news/shin-soo-choo-2009-walk-off-single-seagulls",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/huq8wzst2mrxixcvvjry",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Tim Stebbins",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T17:15:52+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "12h ago"
     }
   ]
 }
