@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:14:35.058821+00:00",
+  "updated_at": "2026-12-20T04:12:48.063205+00:00",
   "news": [
     {
       "title": "The best Minor League promos of 2026 -- one from every organization",
@@ -12,7 +12,20 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-20T00:45:17+00:00",
-      "time_ago": "1h ago"
+      "time_ago": "3h ago"
+    },
+    {
+      "title": "MLB lockout updates: Latest on where CBA negotiations stand",
+      "link": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
+      "summary": "Are the two sides talking? When will they meet again? Here's what you need to know during baseball's labor war.",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760801_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-19T23:15:50+00:00",
+      "time_ago": "4h ago"
     },
     {
       "title": "When the great Ted Williams managed Rangers in their inaugural season",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T22:22:32+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "Every holiday season, the Racing Presidents don their ballet shoes",
@@ -38,72 +51,59 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T20:31:05+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "7h ago"
     },
     {
-      "title": "Looking back at Webb's 'Maddux' from Cy-winning '06 season",
-      "link": "https://www.mlb.com/news/brandon-webb-maddux-shutout-vs-cardinals",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/tkkc4bajtxnusywzqwam",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Steve Gilbert",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-19T17:20:47+00:00",
-      "time_ago": "8h ago"
-    },
-    {
-      "title": "When Griffey hit the warehouse and stole the Derby show",
-      "link": "https://www.mlb.com/news/ken-griffey-jr-1993-home-run-derby-warehouse",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/liwliooikgfgzreyrzyf",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Daniel Kramer",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-19T16:44:01+00:00",
+      "title": "↔️ Free agency tracker: Offseason trades, moves",
+      "link": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
+      "summary": "We've got you covered on all the major MLB hot stove signings and trades.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0802%2Fr1696679_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-19T18:38:06+00:00",
       "time_ago": "9h ago"
     },
     {
-      "title": "The moments that helped carry Kaline to the Hall of Fame",
-      "link": "https://www.mlb.com/news/al-kaline-top-moments",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/e6spspnq0lpgko8o2ian",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Chris Haft",
+      "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+      "link": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+      "summary": "MLB will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1761835_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-19T05:05:00+00:00",
-      "time_ago": "21h ago"
+      "pub_date": "2026-12-19T18:38:05+00:00",
+      "time_ago": "9h ago"
     },
     {
-      "title": "The best baseball players born on Dec. 19",
-      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-19",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/oecmmccif6yxbvx295u1",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Dawn Klemish",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-19T05:00:00+00:00",
-      "time_ago": "21h ago"
+      "title": "After liaison to Latino players resigns, MLBPA chief defends union solidarity",
+      "link": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
+      "summary": "MLBPA chief Bruce Meyer told ESPN that he finds it \"offensive\" that owners believe Latino players could break union ranks amid the sport's labor dispute.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0218%2Fr1616883_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-19T18:38:05+00:00",
+      "time_ago": "9h ago"
     },
     {
-      "title": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
-      "link": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/jsxgd7obb37eajjnbxko",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "David Venn",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-19T04:34:29+00:00",
-      "time_ago": "21h ago"
+      "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+      "link": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+      "summary": "No movement was made toward a deal to end the MLB lockout as the league and players' union held their final talks of the year.",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0916%2Fr1387578_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Trade",
+      "tag_color": "#7C3AED",
+      "pub_date": "2026-12-19T18:38:05+00:00",
+      "time_ago": "9h ago"
     }
   ]
 }
