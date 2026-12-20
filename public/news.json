@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-20T01:37:30.491881+00:00",
+  "updated_at": "2026-12-20T02:14:35.058821+00:00",
   "news": [
+    {
+      "title": "The best Minor League promos of 2026 -- one from every organization",
+      "link": "https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ivw9fs9uhbaaxxqykwnz",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Benjamin Hill",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-20T00:45:17+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "When the great Ted Williams managed Rangers in their inaugural season",
       "link": "https://www.mlb.com/news/ted-williams-washington-senators-texas-rangers-manager",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T16:44:01+00:00",
-      "time_ago": "8h ago"
+      "time_ago": "9h ago"
     },
     {
       "title": "The moments that helped carry Kaline to the Hall of Fame",
@@ -64,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T05:05:00+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "21h ago"
     },
     {
       "title": "The best baseball players born on Dec. 19",
@@ -77,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T05:00:00+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "21h ago"
     },
     {
       "title": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
@@ -91,19 +104,6 @@
       "tag_color": "#64748B",
       "pub_date": "2026-12-19T04:34:29+00:00",
       "time_ago": "21h ago"
-    },
-    {
-      "title": "MLB changing uniform policy for teams' local promotions",
-      "link": "https://www.mlb.com/news/mlb-uniforms-promotions",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xbdsmk8xvr35kpeipz5j",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony Castrovince",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-18T23:56:43+00:00",
-      "time_ago": "1d ago"
     }
   ]
 }
