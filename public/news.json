@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:13:04.900094+00:00",
+  "updated_at": "2026-12-24T14:30:56.945081+00:00",
   "news": [
     {
       "title": "These are the most popular Minor Leaguers in each state",
@@ -64,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-24T02:27:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "4 reasons Buehrle deserves to be in Hall of Fame",
@@ -77,7 +77,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-24T02:22:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "Reds hire Wittgren as assistant pitching coach",
@@ -103,7 +103,7 @@
       "tag": "Award",
       "tag_color": "#16A34A",
       "pub_date": "2026-12-23T17:29:07+00:00",
-      "time_ago": "20h ago"
+      "time_ago": "21h ago"
     }
   ]
 }
