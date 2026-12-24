@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:57:37.859853+00:00",
+  "updated_at": "2026-12-24T21:22:43.008257+00:00",
   "news": [
     {
       "title": "Reds sign 3 pitchers to Minor League deals",
@@ -12,7 +12,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-24T20:34:30+00:00",
-      "time_ago": "23m ago"
+      "time_ago": "48m ago"
     },
     {
       "title": "Every MLB team's most recent no-hitter",
@@ -25,7 +25,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-24T16:18:00+00:00",
-      "time_ago": "4h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "These are the most popular Minor Leaguers in each state",
@@ -38,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-24T05:04:00+00:00",
-      "time_ago": "15h ago"
+      "time_ago": "16h ago"
     },
     {
       "title": "The at-bat that took 85 minutes",
@@ -51,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-24T05:04:00+00:00",
-      "time_ago": "15h ago"
+      "time_ago": "16h ago"
     },
     {
       "title": "Best baseball players born on Christmas Eve",
@@ -64,7 +64,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-24T05:00:00+00:00",
-      "time_ago": "15h ago"
+      "time_ago": "16h ago"
     },
     {
       "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
@@ -103,7 +103,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-24T02:22:00+00:00",
-      "time_ago": "18h ago"
+      "time_ago": "19h ago"
     }
   ]
 }
