@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-25T03:19:18.486640+00:00",
+  "updated_at": "2026-12-25T05:09:13.357807+00:00",
   "news": [
+    {
+      "title": "Rickey: The ultimate Christmas gift",
+      "link": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/rx25o2uftgqsvd5cqtw5",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Manny Randhawa",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-26T05:00:00+00:00",
+      "time_ago": "-1431m ago"
+    },
+    {
+      "title": "The best baseball players born on Christmas",
+      "link": "https://www.mlb.com/news/baseball-birthdays-on-christmas-december-25",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/axpk6ko2w8pwl6hxy5bj",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Scott Chiusano",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-25T05:00:00+00:00",
+      "time_ago": "9m ago"
+    },
+    {
+      "title": "Christy Mathewson in pictures",
+      "link": "https://www.mlb.com/news/christy-mathewson-in-pictures",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pgbu995qpubx8dupflok",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "John Thorn",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-25T04:01:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Here's one stat from each farm system that caught our eye in 2026",
+      "link": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1797029637/mlb/r0zebjwgc2vkyacwnhzr",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Jim Callis and Jonathan Mayo",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-25T04:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
+      "link": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pmuugko5qetzrlojuauc",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Dan Cichalski",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-25T00:03:00+00:00",
+      "time_ago": "5h ago"
+    },
     {
       "title": "Reds sign 3 pitchers to Minor League deals",
       "link": "https://www.mlb.com/news/reds-sign-pitchers-to-minor-league-contracts",
@@ -12,7 +77,7 @@
       "tag": "Trade",
       "tag_color": "#7C3AED",
       "pub_date": "2026-12-24T20:34:30+00:00",
-      "time_ago": "6h ago"
+      "time_ago": "8h ago"
     },
     {
       "title": "Every MLB team's most recent no-hitter",
@@ -25,7 +90,7 @@
       "tag": "Highlight",
       "tag_color": "#D97706",
       "pub_date": "2026-12-24T16:18:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "12h ago"
     },
     {
       "title": "These are the most popular Minor Leaguers in each state",
@@ -38,71 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-24T05:04:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "The at-bat that took 85 minutes",
-      "link": "https://www.mlb.com/news/longest-at-bat-ever",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/wo7ul1grovs9iiod60pz",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Matt Monagan",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-24T05:04:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "Best baseball players born on Christmas Eve",
-      "link": "https://www.mlb.com/news/baseball-birthdays-for-christmas-eve-december-24",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/prpamq7hkcqwxd62lniw",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Elizabeth Muratore",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-24T05:00:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
-      "link": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pmuugko5qetzrlojuauc",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Dan Cichalski",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-24T04:33:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "The All-Holiday team of your dreams",
-      "link": "https://www.mlb.com/news/baseball-players-with-holiday-names",
-      "summary": "Now Dasher! On Cupid! Hey Rudolph, you're pitching",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/pceuhollkemczxjiovhp",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Matt Monagan",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-24T02:27:00+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "4 reasons Buehrle deserves to be in Hall of Fame",
-      "link": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/bsxdhxmrya1byh5snbpb",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Paul Casella",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-24T02:22:00+00:00",
       "time_ago": "1d ago"
     }
   ]
