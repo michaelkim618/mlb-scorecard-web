@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-27T04:55:12.199656+00:00",
+  "updated_at": "2026-12-27T06:08:36.067079+00:00",
   "news": [
+    {
+      "title": "They own baseball's longest winning streak. The story doesn't end there",
+      "link": "https://www.mlb.com/news/salt-lake-city-trappers-winning-streak-record",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zhszvvbvylj6yhniotay",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Anthony Castrovince",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-27T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
+      "link": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yioxsblojfxikxdmlzjv",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-27T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "The New Mexico gas station owner who once was home run king",
+      "link": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/tkxpmlgxsngz6y97kogm",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Michael Clair",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-27T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "The little-known legend of Spottswood Poles",
+      "link": "https://www.mlb.com/news/the-story-of-spottswood-poles",
+      "summary": "Faster than Cool Papa Bell? A .610 average against MLB pitchers?",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/bljsjr3m5d4lmwa2buj3",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Matt Monagan",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-27T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "Hamels' 10 most memorable moments",
+      "link": "https://www.mlb.com/news/cole-hamels-top-career-moments",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/dbdmojt0myyulvlpm0ux",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Paul Casella",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-27T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
+    {
+      "title": "The best baseball players born on Dec. 27",
+      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-27",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/v9hsnko1tcs7936pd6wa",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Dan Cichalski",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-27T05:00:00+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "One cool stat for every player on HOF ballot",
       "link": "https://www.mlb.com/news/hall-of-fame-nominees-fun-facts-and-statistics",
@@ -12,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-26T05:00:00+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "1d ago"
     },
     {
       "title": "Let the inspirational Jim Abbott explain 'what my little hand has taught me'",
@@ -25,84 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-26T05:00:00+00:00",
-      "time_ago": "23h ago"
-    },
-    {
-      "title": "The 'Curse of the Bambino,' explained",
-      "link": "https://www.mlb.com/news/curse-of-the-bambino",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/gjougy3qghymlekrkybx",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony Castrovince",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-26T05:00:00+00:00",
-      "time_ago": "23h ago"
-    },
-    {
-      "title": "The best baseball players born on Dec. 26",
-      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-26",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/lssiyzyemfqvy6ee1raq",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Shaun O'Neill",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-26T05:00:00+00:00",
-      "time_ago": "23h ago"
-    },
-    {
-      "title": "Every MLB team's most recent no-hitter",
-      "link": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/wtg5vkk0hgjs5jlsfvag",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Will Leitch",
-      "tag": "Highlight",
-      "tag_color": "#D97706",
-      "pub_date": "2026-12-26T05:00:00+00:00",
-      "time_ago": "23h ago"
-    },
-    {
-      "title": "10 moments that defined Carlton Fisk's career",
-      "link": "https://www.mlb.com/news/carlton-fisk-greatest-moments",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/lyaiiieyeriyknppsnuo",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Chris Haft",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-26T05:00:00+00:00",
-      "time_ago": "23h ago"
-    },
-    {
-      "title": "250 for 250: Top 10 bloopers",
-      "link": "https://www.mlb.com/news/best-bloopers-in-baseball-history",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/t1drplewzh6dhhqsplly",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jason Foster",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-26T04:22:00+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "Baseball wives share keys to business success at MLBPAA summit",
-      "link": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/tcgghguvgdm6ufq53ira",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Christina De Nicola",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-26T00:05:00+00:00",
       "time_ago": "1d ago"
     }
   ]
