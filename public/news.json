@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:52:29.848389+00:00",
+  "updated_at": "2026-12-28T12:06:55.671022+00:00",
   "news": [
     {
       "title": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
@@ -12,7 +12,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T05:46:00+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "There will only ever be one Bill 'Spaceman' Lee",
@@ -25,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T05:19:00+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "The best baseball players born on Dec. 28",
@@ -38,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T05:13:00+00:00",
-      "time_ago": "5h ago"
+      "time_ago": "6h ago"
     },
     {
       "title": "Honus Wagner played on an integrated team in his first pro season",
@@ -51,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T03:52:16+00:00",
-      "time_ago": "7h ago"
+      "time_ago": "8h ago"
     },
     {
       "title": "Here’s what makes Jimmy Rollins a Hall of Famer",
@@ -64,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T03:25:00+00:00",
-      "time_ago": "7h ago"
+      "time_ago": "8h ago"
     },
     {
       "title": "Here are the breakout prospects of the year -- one for each team",
@@ -77,33 +77,33 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-27T20:38:00+00:00",
-      "time_ago": "14h ago"
+      "time_ago": "15h ago"
     },
     {
-      "title": "They own baseball's longest winning streak. The story doesn't end there",
-      "link": "https://www.mlb.com/news/salt-lake-city-trappers-winning-streak-record",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/zhszvvbvylj6yhniotay",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony Castrovince",
+      "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+      "link": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+      "summary": "Rob Manfred told Congress on Wednesday that MLB has lost money in seven years while defending its push for a salary cap.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1103%2Fr1740589_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-27T05:00:00+00:00",
-      "time_ago": "1d ago"
+      "pub_date": "2026-12-27T18:57:19+00:00",
+      "time_ago": "17h ago"
     },
     {
-      "title": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
-      "link": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/yioxsblojfxikxdmlzjv",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-27T05:00:00+00:00",
-      "time_ago": "1d ago"
+      "title": "Bobby Shantz, '52 AL MVP and 3-time All-Star, dies at 101",
+      "link": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101",
+      "summary": "Bobby Shantz, the 1952 Most Valuable Player in the American League and last living member of the Philadelphia Athletics, has died. He was 101.",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2015%2F0522%2Fmlb_a_glove01jr_B_1296x729.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
+      "tag": "Award",
+      "tag_color": "#16A34A",
+      "pub_date": "2026-12-27T18:57:19+00:00",
+      "time_ago": "17h ago"
     }
   ]
 }
