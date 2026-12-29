@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-29T16:15:41.101808+00:00",
+  "updated_at": "2026-12-29T20:40:33.665552+00:00",
   "news": [
+    {
+      "title": "20 exciting prospects set for professional debuts in 2027",
+      "link": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pe3ccdnrysxvivoneusy",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Ben Weinrib",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-29T20:00:08+00:00",
+      "time_ago": "40m ago"
+    },
     {
       "title": "Acta, Espada, others give coaching advice at MLBPAA summit",
       "link": "https://www.mlb.com/news/mlbpaa-summit-includes-coaching-playbook-panel",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:05+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "15h ago"
     },
     {
       "title": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "15h ago"
     },
     {
       "title": "6 reasons David Wright belongs in the Hall",
@@ -38,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "15h ago"
     },
     {
       "title": "250 for 250: Top 10 batting stances",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "15h ago"
     },
     {
       "title": "The best baseball players born on Dec. 29",
@@ -64,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "11h ago"
+      "time_ago": "15h ago"
     },
     {
       "title": "The 12 top moments from the 2026 Minor League season",
@@ -77,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T20:51:33+00:00",
-      "time_ago": "19h ago"
+      "time_ago": "23h ago"
     },
     {
       "title": "Here are the best 3B in history, team by team",
@@ -90,19 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-28T15:23:00+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
-      "link": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/kyg77jgz2fpprfxh0qgz",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Anthony Castrovince",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-28T05:46:00+00:00",
       "time_ago": "1d ago"
     }
   ]
