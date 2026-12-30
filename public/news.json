@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:41:11.564492+00:00",
+  "updated_at": "2026-12-30T05:33:17.423462+00:00",
   "news": [
     {
       "title": "20 exciting prospects set for professional debuts in 2027",
@@ -11,8 +11,73 @@
       "author": "Ben Weinrib",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-29T20:00:08+00:00",
-      "time_ago": "7h ago"
+      "pub_date": "2026-12-30T05:12:00+00:00",
+      "time_ago": "21m ago"
+    },
+    {
+      "title": "More than 60 years later, Vin's Koufax call is still perfect",
+      "link": "https://www.mlb.com/news/vin-scully-call-of-sandy-koufax-perfect-game-60-years-later",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ynhrxvuyavxkgqiutymy",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Sweeny Murti",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-30T05:01:00+00:00",
+      "time_ago": "32m ago"
+    },
+    {
+      "title": "250 for 250: Top 10 perfectos and no-nos",
+      "link": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/b8ol91b8gwh7j7c4nmxz",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian Murphy",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-30T05:01:00+00:00",
+      "time_ago": "32m ago"
+    },
+    {
+      "title": "The best baseball players born on Dec. 30",
+      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-30",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/o5v9iifu485mdkcejxgd",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Bryan Horowitz",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-30T05:01:00+00:00",
+      "time_ago": "32m ago"
+    },
+    {
+      "title": "Hall of Famer or not, Mark Buehrle was extraordinary",
+      "link": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
+      "summary": "Durable left-hander is one of eight pitchers with 14 straight 200-inning seasons",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/jdjf4nrxyqghky1unwdw",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Thomas Harrigan",
+      "tag": "Highlight",
+      "tag_color": "#D97706",
+      "pub_date": "2026-12-30T05:00:22+00:00",
+      "time_ago": "32m ago"
+    },
+    {
+      "title": "How to wake up your team during a losing streak? Try sleeping in the dugout",
+      "link": "https://www.mlb.com/news/vermont-expos-general-manager-slept-in-dugout-during-losing-streak",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/qf7rezxy00xm2wyuc6j8",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Scott Chiusano",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-30T05:00:00+00:00",
+      "time_ago": "33m ago"
     },
     {
       "title": "Acta, Espada, others give coaching advice at MLBPAA summit",
@@ -25,7 +90,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:05+00:00",
-      "time_ago": "22h ago"
+      "time_ago": "1d ago"
     },
     {
       "title": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
@@ -38,71 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "6 reasons David Wright belongs in the Hall",
-      "link": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/xxtaotqlhwjsyrt241y4",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Shanthi Sepe-Chepuru",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "250 for 250: Top 10 batting stances",
-      "link": "https://www.mlb.com/news/top-batting-stances-in-baseball-history",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/x7fut3te3wmsk5biwxh8",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Jason Foster",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "The best baseball players born on Dec. 29",
-      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-29",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/mlb/ljlafv5vvqbtkznun4wu",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Michael Reynolds",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-29T05:00:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "The 12 top moments from the 2026 Minor League season",
-      "link": "https://www.mlb.com/news/12-top-moments-from-2026-milb-season",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ca9rhn0w45yqdgwshsdf",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Benjamin Hill",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-28T20:51:33+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "Here are the best 3B in history, team by team",
-      "link": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/private/t_16x9/t_w1024/v1586820893/mlb/tlmmcqs2ib1vjjfw12cy",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-28T15:23:00+00:00",
       "time_ago": "1d ago"
     }
   ]
