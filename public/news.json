@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-31T03:50:53.330580+00:00",
+  "updated_at": "2026-12-31T05:35:31.081437+00:00",
   "news": [
+    {
+      "title": "Remembering those the baseball world lost in 2026",
+      "link": "https://www.mlb.com/news/notable-2026-baseball-deaths",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/v1798640475/mlb/ucojn7xdon8bapddojhf",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Will Leitch",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-31T04:59:30+00:00",
+      "time_ago": "35m ago"
+    },
+    {
+      "title": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
+      "link": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bk9estypss9powxnwd6f",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Manny Randhawa",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2026-12-31T03:46:45+00:00",
+      "time_ago": "1h ago"
+    },
     {
       "title": "The making of Tim Lincecum, the whirling dervish out of Washington",
       "link": "https://www.mlb.com/news/tim-lincecum-got-his-pitching-start-at-washington",
@@ -12,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-31T00:05:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "For CC, Pettitte is already a Hall of Famer",
@@ -25,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-31T00:01:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "250 for 250: Top 10 in-stadium traditions",
@@ -38,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-30T23:59:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "25 of the best baseball movies ever",
@@ -51,7 +77,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-30T23:58:00+00:00",
-      "time_ago": "3h ago"
+      "time_ago": "5h ago"
     },
     {
       "title": "These 10 prospects are one tool away",
@@ -64,46 +90,20 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-30T20:30:00+00:00",
-      "time_ago": "7h ago"
+      "time_ago": "9h ago"
     },
     {
-      "title": "20 exciting prospects set for professional debuts in 2027",
-      "link": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/pe3ccdnrysxvivoneusy",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Ben Weinrib",
+      "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+      "link": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+      "summary": "Rob Manfred told Congress on Wednesday that MLB has lost money in seven years while defending its push for a salary cap.",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1103%2Fr1740589_1296x729_16%2D9.jpg",
+      "source": "ESPN",
+      "source_color": "#D50A0A",
+      "author": "",
       "tag": "MLB News",
       "tag_color": "#64748B",
-      "pub_date": "2026-12-30T05:12:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "More than 60 years later, Vin's Koufax call is still perfect",
-      "link": "https://www.mlb.com/news/vin-scully-call-of-sandy-koufax-perfect-game-60-years-later",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/ynhrxvuyavxkgqiutymy",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Sweeny Murti",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-30T05:01:00+00:00",
-      "time_ago": "22h ago"
-    },
-    {
-      "title": "250 for 250: Top 10 perfectos and no-nos",
-      "link": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/b8ol91b8gwh7j7c4nmxz",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Brian Murphy",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-30T05:01:00+00:00",
-      "time_ago": "22h ago"
+      "pub_date": "2026-12-30T12:08:44+00:00",
+      "time_ago": "17h ago"
     }
   ]
 }
