@@ -1,6 +1,19 @@
 {
-  "updated_at": "2027-01-02T02:46:50.115410+00:00",
+  "updated_at": "2027-01-02T03:01:51.881895+00:00",
   "news": [
+    {
+      "title": "1 fun (or weird) highlight for each 2027 first-time HOF candidate",
+      "link": "https://www.mlb.com/news/fun-highlights-of-2027-baseball-hall-of-fame-candidates",
+      "summary": "",
+      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/svrpxlnidl09zubjrjhr",
+      "source": "MLB.com",
+      "source_color": "#002D72",
+      "author": "Brian Murphy",
+      "tag": "MLB News",
+      "tag_color": "#64748B",
+      "pub_date": "2027-01-02T02:54:13+00:00",
+      "time_ago": "7m ago"
+    },
     {
       "title": "Best baseball players born on New Year's",
       "link": "https://www.mlb.com/news/baseball-birthdays-for-january-1",
@@ -12,7 +25,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2027-01-01T05:00:00+00:00",
-      "time_ago": "21h ago"
+      "time_ago": "22h ago"
     },
     {
       "title": "5 reasons Utley belongs in the Hall of Fame",
@@ -25,7 +38,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2027-01-01T02:52:00+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "1d ago"
     },
     {
       "title": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
@@ -38,7 +51,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2027-01-01T02:52:00+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "1d ago"
     },
     {
       "title": "How the Tigers won the 1907 AL pennant, in Ty Cobb's words",
@@ -51,7 +64,7 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2027-01-01T02:51:45+00:00",
-      "time_ago": "23h ago"
+      "time_ago": "1d ago"
     },
     {
       "title": "10 prospect storylines to watch in 2027",
@@ -90,19 +103,6 @@
       "tag": "MLB News",
       "tag_color": "#64748B",
       "pub_date": "2026-12-31T04:59:30+00:00",
-      "time_ago": "1d ago"
-    },
-    {
-      "title": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
-      "link": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
-      "summary": "",
-      "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_16x9/t_w1024/mlb/bk9estypss9powxnwd6f",
-      "source": "MLB.com",
-      "source_color": "#002D72",
-      "author": "Manny Randhawa",
-      "tag": "MLB News",
-      "tag_color": "#64748B",
-      "pub_date": "2026-12-31T03:46:45+00:00",
       "time_ago": "1d ago"
     }
   ]
